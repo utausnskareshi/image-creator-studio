@@ -19,10 +19,10 @@ jobs:
       - name: リポジトリを取得
         uses: actions/checkout@v4
 
+      # pnpm のバージョンは package.json の "packageManager" (pnpm@10.33.2) から解決する。
+      # ここで version を併記すると二重指定エラー(ERR_PNPM_BAD_PM_VERSION)になるため指定しない。
       - name: pnpm を用意
         uses: pnpm/action-setup@v4
-        with:
-          version: 10
 
       - name: Node.js を用意
         uses: actions/setup-node@v4
