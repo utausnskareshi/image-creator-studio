@@ -1,0 +1,81 @@
+[project]
+name = "ics-backend"
+version = "1.0.0"
+description = "Image Creator Studio のオーケストレーション層。ComfyUIプロセスの管理・モデル管理・生成APIを提供する。"
+requires-python = ">=3.12"
+# 注意: torch / ComfyUI 等の重い依存はここに含めない。
+#       それらは ComfyUI 側の独立した仮想環境で管理し、本層はHTTP経由で制御する。
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.34",
+    "httpx>=0.28",
+    "websockets>=14",
+    "pydantic>=2.10",
+    "pydantic-settings>=2.7",
+    # hf_xet(Rust製・chunkベース重複排除)で大容量モデルのDLを高速化する。
+    # 0.32以降は [hf_xet] エクストラで hf_xet が同梱され、Xet対応リポジトリで自動的に使われる。
+    # 中断時も取得済みchunkを再利用するため実質的なレジュームになる。
+    "huggingface-hub[hf_xet]>=0.32",
+    "psutil>=6.1",
+    "nvidia-ml-py>=12.560",
+    "aiofiles>=24.1",
+    "python-multipart>=0.0.20",
+    "packaging>=24.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.9",
+    "mypy>=1.14",
+    "pytest>=8.3",
+    "pytest-asyncio>=0.25",
+    "types-aiofiles",
+    "types-psutil",
+]
+# 注: プロンプト生成のLLMランタイムは Python パッケージではなく、公式 llama.cpp の
+# Windows CPU バイナリ(llama-server)を実行時に data_dir 配下へDLして使う(llm_runtime.py)。
+# 実行時にISAを自動選択するため AVX-512 非対応CPUでも動作する。追加の Python 依存は不要。
+
+[project.scripts]
+ics-backend = "ics_backend.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ics_backend"]
+# リポジトリの .gitignore は data_dir 用に "models/" を広く無視する。これを hatchling が
+# 拾うと wheel から ics_backend/models(catalog.json 等)が欠落し、クリーン機で起動時に
+# ModuleNotFoundError となる。VCS無視の影響を受けないよう明示的に全ファイルを同梱する。
+ignore-vcs = true
+# バイトコード等のビルド副産物は同梱しない。
+exclude = ["**/__pycache__", "**/*.pyc"]
+
+# ===== Lint / Format (ruff) =====
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src"]
+
+[tool.ruff.lint]
+# 関数型寄り・厳密さを促すルールセット
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF", "ASYNC"]
+# RUF001-003: 日本語docstring/コメントの全角括弧・記号を許容するため除外
+ignore = ["E501", "RUF001", "RUF002", "RUF003"]
+
+# ===== 型チェック (mypy: strict) =====
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true
+plugins = ["pydantic.mypy"]
+
+# 型スタブを持たないサードパーティ(NVML)はimportエラーを許容する
+[[tool.mypy.overrides]]
+module = ["pynvml"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

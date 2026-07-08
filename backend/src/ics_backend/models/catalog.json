@@ -1,0 +1,714 @@
+[
+  {
+    "id": "wan22-ti2v-5b",
+    "name": "Wan 2.2 TI2V-5B (動画生成 I2V)",
+    "type": "video",
+    "family": "Wan",
+    "description": "8GB VRAMで動く画像→動画(I2V)の本命。短尺クリップ向け。本体+umt5エンコーダ+2.2 VAEの3点構成。",
+    "license": "Apache-2.0",
+    "commercial_use": true,
+    "vram_min_mib": 8192,
+    "quant": "fp8",
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+        "repo_path": "split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+        "filename": "wan2.2_ti2v_5B_fp16.safetensors",
+        "dest_subdir": "diffusion_models",
+        "sha256": null,
+        "size_mb": 10200
+      },
+      {
+        "source": "huggingface",
+        "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+        "repo_path": "split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "filename": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "dest_subdir": "text_encoders",
+        "sha256": null,
+        "size_mb": 6700
+      },
+      {
+        "source": "huggingface",
+        "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+        "repo_path": "split_files/vae/wan2.2_vae.safetensors",
+        "filename": "wan2.2_vae.safetensors",
+        "dest_subdir": "vae",
+        "sha256": null,
+        "size_mb": 1410
+      }
+    ]
+  },
+  {
+    "id": "illustrious-xl",
+    "name": "Illustrious XL (アニメ/イラスト)",
+    "type": "checkpoint",
+    "family": "SDXL",
+    "description": "2026のアニメ/イラスト生成で広く使われるSDXLベース。img2img・ControlNet・顔固定の基盤。Clip Skip 2推奨。",
+    "license": "CreativeML Open RAIL++-M (SDXL License・使用制限の遵守が前提)",
+    "commercial_use": true,
+    "vram_min_mib": 6144,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "OnomaAIResearch/Illustrious-XL-v1.0",
+        "filename": "Illustrious-XL-v1.0.safetensors",
+        "dest_subdir": "checkpoints",
+        "sha256": null,
+        "size_mb": 6900
+      }
+    ]
+  },
+  {
+    "id": "sdxl-union-controlnet",
+    "name": "SDXL Union ControlNet (xinsir ProMax)",
+    "type": "controlnet",
+    "family": "SDXL",
+    "description": "1モデルでPose/Depth/Canny等に対応するSDXL用ControlNet。ポーズ変更に使用(type=openpose指定)。",
+    "license": "Apache-2.0",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "xinsir/controlnet-union-sdxl-1.0",
+        "filename": "diffusion_pytorch_model_promax.safetensors",
+        "dest_subdir": "controlnet",
+        "sha256": null,
+        "size_mb": 2500
+      }
+    ]
+  },
+  {
+    "id": "instantid-ipadapter",
+    "name": "InstantID (顔固定)",
+    "type": "ipadapter",
+    "family": "InstantID",
+    "description": "SDXLで顔の同一性を保って生成。別途 InsightFace(antelopev2) と InstantID ControlNet も必要。",
+    "license": "Apache-2.0",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "InstantX/InstantID",
+        "filename": "ip-adapter.bin",
+        "dest_subdir": "instantid",
+        "sha256": null,
+        "size_mb": 1700
+      }
+    ]
+  },
+  {
+    "id": "instantid-controlnet",
+    "name": "InstantID ControlNet",
+    "type": "controlnet",
+    "family": "InstantID",
+    "description": "InstantIDの顔位置制御用ControlNet。顔固定に併用する。",
+    "license": "Apache-2.0",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "InstantX/InstantID",
+        "repo_path": "ControlNetModel/diffusion_pytorch_model.safetensors",
+        "filename": "diffusion_pytorch_model.safetensors",
+        "dest_subdir": "controlnet/instantid",
+        "sha256": null,
+        "size_mb": 2500
+      }
+    ]
+  },
+  {
+    "id": "sdxl-vae",
+    "name": "SDXL VAE (任意・VAE上書き用)",
+    "type": "vae",
+    "family": "SDXL",
+    "description": "SDXL標準VAE。多くのcheckpointは内蔵VAEで足りるが、VAEが弱い版の上書き用に任意導入。",
+    "license": "MIT",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "stabilityai/sdxl-vae",
+        "filename": "sdxl_vae.safetensors",
+        "dest_subdir": "vae",
+        "sha256": null,
+        "size_mb": 335
+      }
+    ]
+  },
+  {
+    "id": "flux-text-encoders",
+    "name": "FLUX Text Encoders (T5-XXL fp8 + CLIP-L)",
+    "type": "text_encoder",
+    "family": "FLUX.1",
+    "description": "FLUX分離方式(UNETLoader)で使うT5-XXL(fp8)とCLIP-L。単一fp8 checkpoint方式では不要。",
+    "license": "各エンコーダのライセンスに従う",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": "fp8",
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "comfyanonymous/flux_text_encoders",
+        "filename": "t5xxl_fp8_e4m3fn.safetensors",
+        "dest_subdir": "text_encoders",
+        "sha256": null,
+        "size_mb": 4890
+      },
+      {
+        "source": "huggingface",
+        "repo": "comfyanonymous/flux_text_encoders",
+        "filename": "clip_l.safetensors",
+        "dest_subdir": "text_encoders",
+        "sha256": null,
+        "size_mb": 246
+      }
+    ]
+  },
+  {
+    "id": "flux1-schnell-fp8",
+    "name": "FLUX.1 [schnell] fp8 (全部入りcheckpoint)",
+    "type": "checkpoint",
+    "family": "FLUX.1",
+    "description": "4ステップ生成の高速Flux(CLIP/VAE内蔵の単一fp8)。Apache-2.0で商用可。CFG=1・steps=4・scheduler=simpleで使用。8GBは--lowvram推奨。",
+    "license": "Apache-2.0",
+    "commercial_use": true,
+    "vram_min_mib": 8192,
+    "quant": "fp8",
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "Comfy-Org/flux1-schnell",
+        "filename": "flux1-schnell-fp8.safetensors",
+        "dest_subdir": "checkpoints",
+        "sha256": null,
+        "size_mb": 17200
+      }
+    ]
+  },
+  {
+    "id": "sdxl-lightning-8step-lora",
+    "name": "SDXL-Lightning 8step LoRA (高速化)",
+    "type": "lora",
+    "family": "SDXL",
+    "description": "8ステップ高速生成LoRA。公式推奨: sampler=euler, scheduler=sgm_uniform, CFG=1(公式は0), steps=8。選択時に自動設定。",
+    "license": "OpenRAIL++ (要確認)",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "ByteDance/SDXL-Lightning",
+        "filename": "sdxl_lightning_8step_lora.safetensors",
+        "dest_subdir": "loras",
+        "sha256": null,
+        "size_mb": 394
+      }
+    ]
+  },
+  {
+    "id": "4x-ultrasharp",
+    "name": "4x-UltraSharp (アップスケール)",
+    "type": "upscale_model",
+    "family": "ESRGAN",
+    "description": "定番の4倍アップスケールモデル。低VRAMでの生成結果を高解像度化する(内部タイル処理あり)。",
+    "license": "作者規約に従う(要確認)",
+    "commercial_use": false,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "Kim2091/UltraSharp",
+        "filename": "4x-UltraSharp.safetensors",
+        "dest_subdir": "upscale_models",
+        "sha256": null,
+        "size_mb": 67
+      }
+    ]
+  },
+  {
+    "id": "insightface-antelopev2",
+    "name": "InsightFace antelopev2 (顔解析)",
+    "type": "insightface",
+    "family": "InsightFace",
+    "description": "InstantID等の顔固定で使う顔検出・埋め込みモデル群(5つのonnx)。models/insightface/models/antelopev2 に配置。",
+    "license": "研究用途(要確認)",
+    "commercial_use": false,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "DIAMONIK7777/antelopev2",
+        "filename": "1k3d68.onnx",
+        "dest_subdir": "insightface/models/antelopev2",
+        "sha256": null,
+        "size_mb": 144
+      },
+      {
+        "source": "huggingface",
+        "repo": "DIAMONIK7777/antelopev2",
+        "filename": "2d106det.onnx",
+        "dest_subdir": "insightface/models/antelopev2",
+        "sha256": null,
+        "size_mb": 5
+      },
+      {
+        "source": "huggingface",
+        "repo": "DIAMONIK7777/antelopev2",
+        "filename": "genderage.onnx",
+        "dest_subdir": "insightface/models/antelopev2",
+        "sha256": null,
+        "size_mb": 2
+      },
+      {
+        "source": "huggingface",
+        "repo": "DIAMONIK7777/antelopev2",
+        "filename": "glintr100.onnx",
+        "dest_subdir": "insightface/models/antelopev2",
+        "sha256": null,
+        "size_mb": 261
+      },
+      {
+        "source": "huggingface",
+        "repo": "DIAMONIK7777/antelopev2",
+        "filename": "scrfd_10g_bnkps.onnx",
+        "dest_subdir": "insightface/models/antelopev2",
+        "sha256": null,
+        "size_mb": 17
+      }
+    ]
+  },
+  {
+    "id": "u2net-rembg",
+    "name": "u2net (背景除去)",
+    "type": "rembg",
+    "family": "rembg",
+    "description": "背景除去(rembg)で使うセグメンテーションモデル。背景除去画面に必要。U2NET_HOMEとしてdata_dir配下へ配置する。",
+    "license": "Apache-2.0",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "url",
+        "url": "https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2net.onnx",
+        "filename": "u2net.onnx",
+        "dest_subdir": "u2net",
+        "sha256": null,
+        "size_mb": 176
+      }
+    ]
+  },
+  {
+    "id": "dwpose-annotator",
+    "name": "DWPose 姿勢検出 (ポーズ変更)",
+    "type": "controlnet_aux",
+    "family": "DWPose",
+    "description": "ポーズ変更(ControlNet)の姿勢抽出に使うDWPoseの検出/推定モデル(yolox_l + dw-ll_ucoco_384, ONNX)。comfyui_controlnet_aux が AUX_ANNOTATOR_CKPTS_PATH(data_dir配下)から参照する。",
+    "license": "Apache-2.0",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "yzd-v/DWPose",
+        "filename": "yolox_l.onnx",
+        "dest_subdir": "aux/yzd-v/DWPose",
+        "sha256": null,
+        "size_mb": 217
+      },
+      {
+        "source": "huggingface",
+        "repo": "yzd-v/DWPose",
+        "filename": "dw-ll_ucoco_384.onnx",
+        "dest_subdir": "aux/yzd-v/DWPose",
+        "sha256": null,
+        "size_mb": 134
+      }
+    ]
+  },
+  {
+    "id": "qwen2.5-1.5b-instruct-gguf",
+    "name": "Qwen2.5 1.5B Instruct (プロンプト生成・軽量)",
+    "type": "prompt_llm",
+    "family": "Qwen",
+    "description": "日本語→英語プロンプト変換用のローカルLLM(CPU/GGUF)。最軽量・高速。GPUは使わず画像生成とVRAMを奪い合わない。",
+    "license": "Apache-2.0",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": "gguf-q4_k_m",
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+        "filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "dest_subdir": "llm",
+        "sha256": null,
+        "size_mb": 1066
+      }
+    ]
+  },
+  {
+    "id": "qwen2.5-3b-instruct-gguf",
+    "name": "Qwen2.5 3B Instruct (プロンプト生成・高品質)",
+    "type": "prompt_llm",
+    "family": "Qwen",
+    "description": "日本語→英語プロンプト変換用のローカルLLM(CPU/GGUF)。1.5Bより高品質でやや低速。GPUは使わない。",
+    "license": "Apache-2.0",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": "gguf-q4_k_m",
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+        "filename": "qwen2.5-3b-instruct-q4_k_m.gguf",
+        "dest_subdir": "llm",
+        "sha256": null,
+        "size_mb": 2007
+      }
+    ]
+  },
+  {
+    "id": "ffmpeg",
+    "name": "FFmpeg (パラパラ動画の出力)",
+    "type": "tool",
+    "family": "ffmpeg",
+    "description": "コマ割り動画(パラパラ動画)画面で、生成したコマを GIF/APNG/MP4 へ連結・出力するために使用。data_dir 配下へ配置し、アンインストールで完全削除される。",
+    "license": "GPL-3.0 (gyan.dev essentials build・x264等を含む)",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "url",
+        "url": "https://github.com/GyanD/codexffmpeg/releases/download/7.1/ffmpeg-7.1-essentials_build.zip",
+        "filename": "ffmpeg-7.1-essentials_build.zip",
+        "dest_subdir": "ffmpeg",
+        "sha256": null,
+        "size_mb": 88,
+        "extract": true
+      }
+    ]
+  },
+  {
+    "id": "animatelcm-motion",
+    "name": "AnimateLCM モーションモジュール (パラパラ動画)",
+    "type": "motion_module",
+    "family": "AnimateLCM",
+    "description": "SD1.5用の高速アニメーション生成モジュール(AnimateDiff系)。パラパラ動画画面で、一貫した連続フレームを少ステップで生成する。models/animatediff_models へ配置。",
+    "license": "MIT (上流 G-U-N/AnimateLCM。HF配布の重みにライセンス表記が無いため要確認)",
+    "commercial_use": true,
+    "vram_min_mib": 6144,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "wangfuyun/AnimateLCM",
+        "filename": "AnimateLCM_sd15_t2v.ckpt",
+        "dest_subdir": "animatediff_models",
+        "sha256": null,
+        "size_mb": 1810
+      }
+    ]
+  },
+  {
+    "id": "animatelcm-lora",
+    "name": "AnimateLCM LoRA (パラパラ動画・高速化)",
+    "type": "lora",
+    "family": "AnimateLCM",
+    "description": "AnimateLCMの少ステップ生成に必須のLCM LoRA。パラパラ動画でモーションモジュールと併用する(LCMサンプラ・4〜8ステップ)。models/loras へ配置。",
+    "license": "MIT (上流 G-U-N/AnimateLCM。HF配布の重みにライセンス表記が無いため要確認)",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "wangfuyun/AnimateLCM",
+        "filename": "AnimateLCM_sd15_t2v_lora.safetensors",
+        "dest_subdir": "loras",
+        "sha256": null,
+        "size_mb": 135
+      }
+    ]
+  },
+  {
+    "id": "toonyou-sd15",
+    "name": "ToonYou Beta6 (SD1.5・カートゥーン/アニメ)",
+    "type": "checkpoint",
+    "family": "SD1.5",
+    "description": "パラパラ動画向きのカートゥーン/アニメ調SD1.5チェックポイント。AnimateLCMと組み合わせてループアニメを作る。512×512基準。",
+    "license": "CreativeML Open RAIL-M (Civitai原典の表記。HFミラーはライセンス表記が無いため要確認)",
+    "commercial_use": true,
+    "vram_min_mib": 4096,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "frankjoshua/toonyou_beta6",
+        "filename": "toonyou_beta6.safetensors",
+        "dest_subdir": "checkpoints",
+        "sha256": null,
+        "size_mb": 2300
+      }
+    ]
+  },
+  {
+    "id": "dreamshaper8-sd15",
+    "name": "DreamShaper 8 (SD1.5・汎用)",
+    "type": "checkpoint",
+    "family": "SD1.5",
+    "description": "汎用のSD1.5チェックポイント(半実写〜イラスト)。AnimateLCMと組み合わせてパラパラ動画に使える。512×512基準。",
+    "license": "CreativeML Open RAIL-M (diffusers版 Lykon/dreamshaper-8 準拠。単一ファイル版はライセンス表記が other のため要確認)",
+    "commercial_use": true,
+    "vram_min_mib": 4096,
+    "quant": null,
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "Lykon/DreamShaper",
+        "filename": "DreamShaper_8_pruned.safetensors",
+        "dest_subdir": "checkpoints",
+        "sha256": null,
+        "size_mb": 2130
+      }
+    ]
+  },
+  {
+    "id": "animagine-xl-4",
+    "name": "Animagine XL 4.0 (アニメ/イラスト)",
+    "type": "checkpoint",
+    "family": "SDXL",
+    "description": "高品質なアニメ/イラスト特化のSDXL派生(8.4M枚学習・Opt版)。画像生成・img2img・ポーズ・顔固定で使える。CFG 4-7・steps 25-28・Euler a 推奨。",
+    "license": "CreativeML Open RAIL++-M (商用可・使用制限の遵守が前提)",
+    "commercial_use": true,
+    "vram_min_mib": 6144,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "cagliostrolab/animagine-xl-4.0",
+        "filename": "animagine-xl-4.0-opt.safetensors",
+        "dest_subdir": "checkpoints",
+        "sha256": null,
+        "size_mb": 6940
+      }
+    ]
+  },
+  {
+    "id": "realvisxl-v5",
+    "name": "RealVisXL V5.0 (写実/フォトリアル)",
+    "type": "checkpoint",
+    "family": "SDXL",
+    "description": "SDXL最高峰クラスの写実(フォトリアル)モデル。人物・風景に強い。CFG 4-7・steps 30前後・DPM++ SDE Karras 推奨。",
+    "license": "CreativeML Open RAIL++-M (商用可・使用制限の遵守が前提)",
+    "commercial_use": true,
+    "vram_min_mib": 6144,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "SG161222/RealVisXL_V5.0",
+        "filename": "RealVisXL_V5.0_fp16.safetensors",
+        "dest_subdir": "checkpoints",
+        "sha256": null,
+        "size_mb": 6940
+      }
+    ]
+  },
+  {
+    "id": "dreamshaper-xl-turbo",
+    "name": "DreamShaper XL Turbo v2 (汎用/高速)",
+    "type": "checkpoint",
+    "family": "SDXL",
+    "description": "イラスト〜写実まで幅広い汎用SDXL(Turbo版で高速)。Turboのため CFG 2・steps 4-8・DPM++ SDE Karras 推奨(通常設定では崩れるので低CFG/少stepsで使用)。",
+    "license": "CreativeML Open RAIL++-M (商用可・使用制限の遵守が前提)",
+    "commercial_use": true,
+    "vram_min_mib": 6144,
+    "quant": null,
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "Lykon/dreamshaper-xl-v2-turbo",
+        "filename": "DreamShaperXL_Turbo_v2.safetensors",
+        "dest_subdir": "checkpoints",
+        "sha256": null,
+        "size_mb": 6940
+      }
+    ]
+  },
+  {
+    "id": "z-image-turbo",
+    "name": "Z-Image-Turbo (高速・写実/汎用)",
+    "type": "checkpoint",
+    "family": "Z-Image",
+    "description": "Alibaba Tongyi の6B高効率モデル。8ステップ・CFG1で高速生成(写実〜汎用)。VRAM8GBは本体をfp8キャストして動作。本体+Qwen3エンコーダ+Flux VAEの3点構成。画像生成専用。",
+    "license": "Apache-2.0 (商用可)",
+    "commercial_use": true,
+    "vram_min_mib": 8192,
+    "quant": "fp8",
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "Comfy-Org/z_image_turbo",
+        "repo_path": "split_files/diffusion_models/z_image_turbo_bf16.safetensors",
+        "filename": "z_image_turbo_bf16.safetensors",
+        "dest_subdir": "diffusion_models",
+        "sha256": null,
+        "size_mb": 12300
+      },
+      {
+        "source": "huggingface",
+        "repo": "Comfy-Org/z_image_turbo",
+        "repo_path": "split_files/text_encoders/qwen_3_4b_fp8_mixed.safetensors",
+        "filename": "qwen_3_4b_fp8_mixed.safetensors",
+        "dest_subdir": "text_encoders",
+        "sha256": null,
+        "size_mb": 5600
+      },
+      {
+        "source": "huggingface",
+        "repo": "Comfy-Org/z_image_turbo",
+        "repo_path": "split_files/vae/ae.safetensors",
+        "filename": "ae.safetensors",
+        "dest_subdir": "vae",
+        "sha256": null,
+        "size_mb": 335
+      }
+    ]
+  },
+  {
+    "id": "counterfeit-xl",
+    "name": "CounterfeitXL V2.5 (2.5D/セミリアル・イラスト)",
+    "type": "checkpoint",
+    "family": "SDXL",
+    "description": "彩度高めの厚塗りイラスト〜セミリアル(2.5D)のSDXL。ネガティブに halo を入れるとハロー軽減。CFG 7前後・steps 25-30・DPM++ 2M Karras 推奨。",
+    "license": "CreativeML Open RAIL++-M (商用可・使用制限の遵守が前提)",
+    "commercial_use": true,
+    "vram_min_mib": 6144,
+    "quant": null,
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "gsdf/CounterfeitXL-V2.0",
+        "repo_path": "CounterfeitXL-V2.5.safetensors",
+        "filename": "CounterfeitXL-V2.5.safetensors",
+        "dest_subdir": "checkpoints",
+        "sha256": null,
+        "size_mb": 6940
+      }
+    ]
+  },
+  {
+    "id": "boomer-art",
+    "name": "Boomer Art Model (絵画/コンセプトアート)",
+    "type": "checkpoint",
+    "family": "SDXL",
+    "description": "油彩・厚塗りの絵画調コンセプトアート(ファンタジー/SF)に強いSDXLフルfinetune。BAStyle で画調固定、by Boris Vallejo/Frank Frazetta 等の作家タグで誘導。CFG 6-7・steps 30・DPM++ 2M Karras 推奨。",
+    "license": "CreativeML Open RAIL-M (商用可・使用制限の遵守が前提)",
+    "commercial_use": true,
+    "vram_min_mib": 6144,
+    "quant": null,
+    "recommended": false,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "nDimensional/Boomer_Art_Model-SDXL",
+        "repo_path": "BAM.safetensors",
+        "filename": "BAM.safetensors",
+        "dest_subdir": "checkpoints",
+        "sha256": null,
+        "size_mb": 6940
+      }
+    ]
+  },
+  {
+    "id": "realesrgan-x4plus",
+    "name": "Real-ESRGAN x4plus (アップスケール・商用可)",
+    "type": "upscale_model",
+    "family": "ESRGAN",
+    "description": "定番の4倍アップスケール。商用可(BSD-3)。生成結果の高解像度化に使う。既存の 4x-UltraSharp(商用不可)の商用向け代替。",
+    "license": "BSD-3-Clause (商用可)",
+    "commercial_use": true,
+    "vram_min_mib": 0,
+    "quant": null,
+    "recommended": true,
+    "verified": true,
+    "files": [
+      {
+        "source": "huggingface",
+        "repo": "Comfy-Org/Real-ESRGAN_repackaged",
+        "repo_path": "RealESRGAN_x4plus.safetensors",
+        "filename": "RealESRGAN_x4plus.safetensors",
+        "dest_subdir": "upscale_models",
+        "sha256": null,
+        "size_mb": 64
+      }
+    ]
+  }
+]

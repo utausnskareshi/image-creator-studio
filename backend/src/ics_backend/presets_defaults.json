@@ -1,0 +1,3426 @@
+{
+  "text2img": [
+    {
+      "name": "【人物・写実】黄昏のポートレート",
+      "params": {
+        "prompt": "RAW photo, photorealistic portrait of a young woman, soft golden hour sunlight, warm rim light, gentle smile, natural skin texture, freckles, detailed eyes, shallow depth of field, bokeh background, shot on 85mm lens, f/1.8, cinematic color grading, highly detailed, sharp focus, professional photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, ugly, cartoon, anime, illustration, 3d render, painting, plastic skin, overexposed",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物・写実】雨の街のビジネスマン",
+      "params": {
+        "prompt": "RAW photo, candid street portrait of a middle-aged businessman in a dark wool coat, rainy city street at night, neon reflections on wet pavement, umbrella, moody cinematic lighting, film grain, detailed face, realistic skin pores, shot on 35mm lens, f/2.0, shallow depth of field, photojournalism, highly detailed",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, ugly, cartoon, anime, illustration, 3d render, painting, plastic skin",
+        "width": 832,
+        "height": 1216,
+        "steps": 28,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物・写実】窓辺の老人の肖像",
+      "params": {
+        "prompt": "RAW photo, intimate close-up portrait of an elderly man with deep wrinkles and weathered skin, white beard, thoughtful expression, soft window light from the side, dark background, detailed eyes, realistic skin texture, fine wrinkle detail, shot on 50mm lens, f/2.8, Rembrandt lighting, black and white photography option, highly detailed, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, ugly, cartoon, anime, illustration, 3d render, painting, smooth skin, youthful",
+        "width": 1024,
+        "height": 1024,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物・アニメ】桜舞う制服の少女",
+      "params": {
+        "prompt": "masterpiece, best quality, amazing quality, newest, absurdres, highres, 1girl, solo, long black hair, brown eyes, school uniform, pleated skirt, gentle smile, cherry blossom petals falling, spring, outdoors, school courtyard, soft sunlight, depth of field, detailed face, beautiful detailed eyes, dynamic angle",
+        "negative_prompt": "worst quality, low quality, normal quality, lowres, jpeg artifacts, bad anatomy, bad hands, missing fingers, extra digit, fewer digits, signature, watermark, username, blurry, artist name, text, error, multiple views, monochrome, realistic, 3d",
+        "width": 832,
+        "height": 1216,
+        "steps": 28,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物・アニメ】夜空を見上げる魔法少女",
+      "params": {
+        "prompt": "masterpiece, best quality, amazing quality, newest, absurdres, highres, 1girl, solo, magical girl, twin tails, blue eyes, frilly dress, glowing magic wand, floating sparkles, starry night sky, full moon, looking up, wind, flowing ribbons, cowboy shot, vibrant colors, beautiful detailed eyes, glowing particles, detailed background",
+        "negative_prompt": "worst quality, low quality, normal quality, lowres, jpeg artifacts, bad anatomy, bad hands, missing fingers, extra digit, fewer digits, signature, watermark, username, blurry, artist name, text, error, multiple views, realistic, 3d, photorealistic",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物・アニメ】白衣の剣士",
+      "params": {
+        "prompt": "masterpiece, best quality, amazing quality, newest, absurdres, highres, 1boy, solo, young male swordsman, white haori, katana, silver hair, sharp eyes, serious expression, dynamic action pose, motion blur, falling leaves, dramatic lighting, dojo background, detailed clothing, cinematic composition, beautiful detailed eyes",
+        "negative_prompt": "worst quality, low quality, normal quality, lowres, jpeg artifacts, bad anatomy, bad hands, missing fingers, extra digit, fewer digits, signature, watermark, username, blurry, artist name, text, error, multiple views, 1girl, realistic, 3d",
+        "width": 832,
+        "height": 1216,
+        "steps": 28,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【風景】霧に沈む渓谷の夜明け",
+      "params": {
+        "prompt": "breathtaking landscape photography, deep mountain valley shrouded in morning mist, layered ridgelines fading into fog, dramatic dawn light breaking through clouds, winding river below, pine forest, atmospheric perspective, golden sunrise, ultra wide angle, high dynamic range, ultra detailed, sharp focus, serene, majestic, no people",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, person, people, human, figure, oversaturated, overexposed, cartoon, anime, 3d render, ugly",
+        "width": 1344,
+        "height": 768,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【風景】満天の星空と高山湖",
+      "params": {
+        "prompt": "stunning nightscape photography, milky way galaxy over a still alpine lake, crystal clear reflection of stars on calm water, snow-capped mountain peaks silhouette, vivid starfield, faint aurora glow on horizon, long exposure, astrophotography, ultra detailed, crisp, tranquil, no people",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, person, people, human, light pollution, oversaturated, cartoon, anime, 3d render, ugly",
+        "width": 1344,
+        "height": 768,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【風景】紅葉の渓流",
+      "params": {
+        "prompt": "vibrant autumn landscape, mountain stream cascading over mossy rocks, brilliant red and orange maple foliage, soft diffused overcast light, long exposure silky water, fallen leaves on rocks, lush forest, rich saturated colors, nature photography, ultra detailed, sharp focus, peaceful, no people",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, person, people, human, oversaturated, overexposed, cartoon, anime, 3d render, ugly, winter, snow",
+        "width": 1216,
+        "height": 832,
+        "steps": 28,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【都市・建築】夜の摩天楼パノラマ",
+      "params": {
+        "prompt": "cinematic cityscape photography, sprawling modern metropolis skyline at blue hour, glittering skyscraper lights, illuminated windows, distant traffic light trails, reflective glass towers, aerial rooftop view, hazy atmosphere, deep depth of field, high dynamic range, ultra detailed, sharp focus, urban grandeur",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, oversaturated, overexposed, cartoon, anime, 3d render, ugly, distorted buildings, warped architecture",
+        "width": 1344,
+        "height": 768,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【都市・建築】古都の石畳の路地",
+      "params": {
+        "prompt": "atmospheric architectural photography, narrow cobblestone alley in an old European town, weathered stone buildings, climbing ivy, warm vintage street lamps glowing at dusk, hanging laundry, wooden shutters, soft golden light, leading lines perspective, ultra detailed, sharp focus, nostalgic, quiet",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, oversaturated, overexposed, cartoon, anime, 3d render, ugly, modern cars, distorted architecture, crowd",
+        "width": 832,
+        "height": 1216,
+        "steps": 28,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【動物・生き物】雪原のキタキツネ",
+      "params": {
+        "prompt": "wildlife photography, red fox standing in a pristine snowfield, thick winter fur, alert expression, breath visible in cold air, soft overcast winter light, falling snow, blurred forest background, telephoto compression, shot on 400mm lens, f/4, shallow depth of field, ultra detailed fur texture, sharp focus on eyes, National Geographic style",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, mutated, extra limbs, malformed, cartoon, anime, 3d render, ugly, human, person",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【動物・生き物】珊瑚礁のウミガメ",
+      "params": {
+        "prompt": "underwater photography, sea turtle gliding over a vibrant coral reef, sunbeams piercing turquoise water, schools of tropical fish, colorful corals, clear blue ocean, dappled light caustics, wide angle, ultra detailed, sharp focus, serene marine scene, professional underwater photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, mutated, extra limbs, malformed, cartoon, anime, 3d render, ugly, human, diver, person, murky water",
+        "width": 1216,
+        "height": 832,
+        "steps": 28,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【ファンタジー】古竜の眠る宝物殿",
+      "params": {
+        "prompt": "epic fantasy concept art, colossal ancient dragon sleeping atop a vast hoard of gold and treasure, glowing molten cracks in its scales, cavernous underground hall, shafts of light from above, scattered jewels and crowns, dramatic chiaroscuro lighting, intricate detail, cinematic scale, highly detailed digital painting, trending fantasy illustration",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, disfigured, mutated, malformed, extra limbs, ugly, bad anatomy, oversaturated, photorealistic photo",
+        "width": 1344,
+        "height": 768,
+        "steps": 32,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【ファンタジー】天空に浮かぶ古城",
+      "params": {
+        "prompt": "fantasy landscape illustration, majestic floating castle suspended among clouds, waterfalls cascading off the edges into the sky, distant flying airships, golden sunset glow, lush hanging gardens, soaring spires, dramatic god rays, vast sense of scale, highly detailed, ethereal atmosphere, epic matte painting, concept art",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, disfigured, mutated, malformed, ugly, oversaturated, photorealistic photo, modern buildings",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【SF】ネオン輝くサイバーパンク都市",
+      "params": {
+        "prompt": "cyberpunk cityscape, rain-soaked futuristic megacity at night, towering neon holographic billboards, flying cars between skyscrapers, dense vertical city, glowing pink and cyan neon signs, wet reflective streets, fog and haze, blade runner aesthetic, cinematic lighting, ultra detailed, sci-fi concept art, atmospheric",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, mutated, malformed, ugly, oversaturated, daytime, clear sky, rural, medieval",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【SF】巨大宇宙ステーションの内部",
+      "params": {
+        "prompt": "science fiction interior concept art, vast futuristic space station hangar, sleek metallic corridors, glowing control panels, large panoramic window revealing a planet and stars, docked spacecraft, volumetric lighting, holographic displays, clean high-tech design, ultra detailed, cinematic perspective, sci-fi illustration",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, mutated, malformed, ugly, oversaturated, cluttered, medieval, fantasy, nature",
+        "width": 1344,
+        "height": 768,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【乗り物】峠を駆けるクラシックカー",
+      "params": {
+        "prompt": "automotive photography, vintage red sports car racing along a winding coastal mountain road, motion blur background, golden afternoon sunlight, glossy reflective paint, dynamic low angle, dust trailing behind, dramatic sky, shot on telephoto lens, panning shot, ultra detailed, sharp focus on car, cinematic",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, malformed, distorted body panels, warped wheels, ugly, cartoon, anime, 3d render, person",
+        "width": 1216,
+        "height": 832,
+        "steps": 28,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【乗り物】霧の港に停泊する帆船",
+      "params": {
+        "prompt": "atmospheric maritime photography, tall wooden sailing ship moored in a misty harbor at dawn, furled sails, intricate rigging, calm reflective water, soft fog, muted cool tones, distant lighthouse, gentle morning light, ultra detailed, sharp focus, serene, cinematic, fine wood and rope detail",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, malformed, distorted hull, ugly, cartoon, anime, 3d render, oversaturated, stormy",
+        "width": 1216,
+        "height": 832,
+        "steps": 28,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【室内・静物】朝陽の差す読書室",
+      "params": {
+        "prompt": "interior photography, cozy home library reading nook, floor-to-ceiling wooden bookshelves, soft morning sunlight streaming through tall windows, dust motes in light beams, comfortable leather armchair, steaming cup of tea on a side table, warm inviting atmosphere, shallow depth of field, ultra detailed, sharp focus, no people",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, person, people, human, cluttered mess, oversaturated, cartoon, anime, 3d render, ugly",
+        "width": 1024,
+        "height": 1024,
+        "steps": 28,
+        "cfg": 5.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【室内・静物】古いデスクの静物画",
+      "params": {
+        "prompt": "still life photography, antique wooden writing desk, vintage brass fountain pen, open leather-bound journal, melting candle, dried roses in a glass vase, scattered old letters, warm Rembrandt lighting against dark background, rich textures, fine detail, shot on 100mm macro lens, f/4, ultra detailed, sharp focus, classical still life composition",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, person, people, hands, oversaturated, cartoon, anime, 3d render, ugly, modern electronics",
+        "width": 1024,
+        "height": 1024,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【食べ物】湯気立つ醤油ラーメン",
+      "params": {
+        "prompt": "professional food photography, steaming bowl of authentic shoyu ramen, glossy broth, soft-boiled marinated egg cut in half, sliced chashu pork, green onions, nori seaweed, bamboo shoots, rising steam, dark rustic wooden table, moody side lighting, shallow depth of field, shot on 50mm lens, f/2.8, ultra detailed, appetizing, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, oversaturated, unappetizing, plastic food, cartoon, anime, 3d render, ugly, messy plating, hands",
+        "width": 1024,
+        "height": 1024,
+        "steps": 28,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【食べ物】木苺のレイヤーケーキ",
+      "params": {
+        "prompt": "professional dessert photography, elegant raspberry layer cake on a white ceramic stand, fluffy cream frosting, fresh raspberries and mint garnish, powdered sugar dusting, bright soft natural light, clean light background, pastel tones, shallow depth of field, shot on 85mm macro lens, f/3.2, ultra detailed, mouthwatering, sharp focus, food magazine style",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, watermark, signature, text, deformed, cropped, oversaturated, unappetizing, plastic food, cartoon, anime, 3d render, ugly, melted, messy, hands",
+        "width": 832,
+        "height": 1216,
+        "steps": 28,
+        "cfg": 5.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【作風・水彩】街角のカフェ",
+      "params": {
+        "prompt": "delicate watercolor painting, charming corner cafe on a European street, wet-on-wet washes, soft bleeding edges, loose expressive brushstrokes, visible paper texture, pastel palette, outdoor tables and striped awning, light and airy, translucent layers, hand-painted illustration, artistic",
+        "negative_prompt": "worst quality, low quality, lowres, jpeg artifacts, blurry, watermark, signature, text, deformed, ugly, photorealistic, photograph, 3d render, hard edges, oversaturated, digital look, harsh outlines",
+        "width": 1216,
+        "height": 832,
+        "steps": 26,
+        "cfg": 5.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【作風・油彩】嵐の海の漁船",
+      "params": {
+        "prompt": "classical oil painting, small fishing boat battling stormy ocean waves, dramatic crashing surf, thick impasto brushstrokes, rich textured paint, turbulent dark sky with breaking light, romanticism style reminiscent of old masters, deep chiaroscuro, moody atmosphere, museum quality, fine art, highly detailed brushwork",
+        "negative_prompt": "worst quality, low quality, lowres, jpeg artifacts, blurry, watermark, signature, text, deformed, ugly, photorealistic, photograph, 3d render, flat colors, digital look, smooth, anime, cartoon",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【作風・浮世絵】大波と富士山",
+      "params": {
+        "prompt": "ukiyo-e japanese woodblock print, towering great wave with foamy claws, distant Mount Fuji, bold flat color planes, strong black outlines, stylized wave patterns, traditional indigo and cream palette, visible woodgrain texture, edo period art style, masterpiece, intricate linework",
+        "negative_prompt": "worst quality, low quality, lowres, jpeg artifacts, blurry, watermark, signature, text, deformed, ugly, photorealistic, photograph, 3d render, gradient shading, western style, modern, realistic shadows",
+        "width": 1216,
+        "height": 832,
+        "steps": 28,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【作風・ピクセルアート】夕暮れのレトロな村",
+      "params": {
+        "prompt": "pixel art, 16-bit retro game style, cozy fantasy village at sunset, blocky pixelated houses with warm glowing windows, cobblestone path, pixel trees and lanterns, limited color palette, crisp pixel clusters, dithering, isometric perspective, nostalgic jrpg aesthetic, detailed pixel scene",
+        "negative_prompt": "worst quality, low quality, lowres, jpeg artifacts, blurry, watermark, signature, text, deformed, ugly, photorealistic, photograph, 3d render, smooth gradients, anti-aliasing, soft edges, painterly",
+        "width": 1216,
+        "height": 832,
+        "steps": 26,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【作風・3DCG】3Dアニメ映画風の小さなロボット",
+      "params": {
+        "prompt": "3d render, stylized 3d cartoon cute little robot character, big expressive glowing eyes, rounded friendly design, glossy metallic body, subsurface scattering, soft studio lighting, vibrant colors, octane render, high detail textures, shallow depth of field, charming animated movie aesthetic, professional cgi, sharp focus",
+        "negative_prompt": "worst quality, low quality, lowres, jpeg artifacts, blurry, watermark, signature, text, deformed, malformed, ugly, photorealistic photo, 2d, flat, sketch, anime, scary, dark, low poly",
+        "width": 1024,
+        "height": 1024,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【作風・線画】繊細なボタニカル線描",
+      "params": {
+        "prompt": "detailed line art, intricate botanical illustration of blooming peonies and leaves, clean precise black ink lines, fine hatching and stippling, monochrome, white background, elegant flowing linework, no shading fills, vintage engraving style, delicate detail, masterpiece pen drawing",
+        "negative_prompt": "worst quality, low quality, lowres, jpeg artifacts, blurry, watermark, signature, text, deformed, ugly, color, colored, painting, photorealistic, photograph, 3d render, shading, gray fills, messy lines",
+        "width": 832,
+        "height": 1216,
+        "steps": 26,
+        "cfg": 5.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【作風・印象派】陽光あふれる花畑",
+      "params": {
+        "prompt": "impressionist oil painting, sunlit field of poppies and wildflowers, loose visible dabbing brushstrokes, vibrant broken color, shimmering light, soft hazy atmosphere, plein air style reminiscent of Monet, warm summer afternoon, dappled sunlight, expressive texture, fine art masterpiece",
+        "negative_prompt": "worst quality, low quality, lowres, jpeg artifacts, blurry, watermark, signature, text, deformed, ugly, photorealistic, photograph, 3d render, sharp hard edges, flat colors, digital look, anime, cartoon, smooth",
+        "width": 1216,
+        "height": 832,
+        "steps": 28,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【動物】雪のフクロウ",
+      "params": {
+        "prompt": "RAW photo of a snowy owl perched on a frosted branch, piercing yellow eyes, intricate white feathers with subtle black speckles, soft overcast winter light, shallow depth of field, photorealistic, highly detailed, sharp focus, 200mm telephoto, wildlife photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【動物】森のオオカミ",
+      "params": {
+        "prompt": "RAW photo of a gray wolf standing alert in a misty pine forest, intense amber gaze, thick layered fur, cold morning light filtering through trees, photorealistic, highly detailed, sharp focus, 135mm, wildlife photography, cinematic atmosphere",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【動物】サバンナのゾウ",
+      "params": {
+        "prompt": "RAW photo of an African elephant walking across golden savanna at sunset, wrinkled textured skin, dust kicked up around feet, warm backlight rim lighting, photorealistic, highly detailed, sharp focus, 100mm, golden hour, wildlife photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【動物】ハチドリと花蜜",
+      "params": {
+        "prompt": "RAW photo of a ruby-throated hummingbird hovering at a red trumpet flower, iridescent feathers, wings frozen in motion, droplets of nectar, bright diffused daylight, photorealistic, highly detailed, sharp focus, macro, high speed photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【海洋】発光するクラゲ",
+      "params": {
+        "prompt": "RAW photo of a translucent moon jellyfish drifting in deep blue water, glowing bioluminescent tendrils, ethereal soft light from above, dark ocean background, photorealistic, highly detailed, sharp focus, underwater photography, dreamy",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【昆虫】青い蝶のマクロ",
+      "params": {
+        "prompt": "RAW macro photo of a blue morpho butterfly resting on a dewy leaf, vivid iridescent wing scales, fine wing texture, soft morning light, blurred green background, photorealistic, highly detailed, sharp focus, 100mm macro lens",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1024,
+        "height": 1024,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【爬虫類】枝のカメレオン",
+      "params": {
+        "prompt": "RAW photo of a panther chameleon gripping a branch, vibrant turquoise and orange scales, curled tail, independently rotating eye, soft jungle backlight, photorealistic, highly detailed, sharp focus, 105mm macro, wildlife photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【動物】氷上のペンギン",
+      "params": {
+        "prompt": "RAW photo of an emperor penguin standing on antarctic sea ice, sleek black and white plumage with golden neck patch, soft polar daylight, distant icebergs, photorealistic, highly detailed, sharp focus, 200mm telephoto, wildlife photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【動物】霧の中のシカ",
+      "params": {
+        "prompt": "RAW photo of a red deer stag with majestic antlers standing in a misty autumn meadow, breath visible in cold air, golden morning backlight, soft bokeh, photorealistic, highly detailed, sharp focus, 300mm telephoto, wildlife photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【海洋】跳ねるイルカ",
+      "params": {
+        "prompt": "RAW photo of a bottlenose dolphin leaping out of turquoise ocean water, glistening wet skin, splashing droplets, bright sunlight, deep blue sea horizon, photorealistic, highly detailed, sharp focus, 400mm telephoto, action wildlife photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【昆虫】葉のテントウムシ",
+      "params": {
+        "prompt": "RAW macro photo of a red ladybug with black spots crawling on a green leaf edge, glossy shell, morning dew droplets, soft natural light, blurred garden background, photorealistic, highly detailed, sharp focus, extreme macro lens",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1024,
+        "height": 1024,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【鳥】川辺のカワセミ",
+      "params": {
+        "prompt": "RAW photo of a common kingfisher perched on a reed above a river, brilliant electric blue and orange plumage, sharp beak, reflective water below, soft side light, photorealistic, highly detailed, sharp focus, 500mm telephoto, wildlife photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【植物】満開の桜並木",
+      "params": {
+        "prompt": "RAW photo of a tunnel of blooming cherry blossom trees in full bloom, delicate pink petals, petals drifting in the air, soft diffused spring daylight, dreamy bokeh, photorealistic, highly detailed, sharp focus, 50mm, shallow depth of field",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【植物】ひまわり畑の夕暮れ",
+      "params": {
+        "prompt": "RAW photo of a vast sunflower field at sunset, rows of golden blossoms facing the warm sun, textured petals and seeds, dramatic orange sky, photorealistic, highly detailed, sharp focus, 35mm wide angle, golden hour landscape",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【植物】多肉植物のマクロ",
+      "params": {
+        "prompt": "RAW macro photo of a rosette succulent plant, geometric overlapping leaves with frosted bloom, subtle pink and green gradients, soft studio light, shallow depth of field, photorealistic, highly detailed, sharp focus, 90mm macro",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1024,
+        "height": 1024,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【植物】森のキノコ群生",
+      "params": {
+        "prompt": "RAW macro photo of a cluster of red fly agaric mushrooms with white spots on a mossy forest floor, damp earthy texture, soft dappled forest light, blurred green background, photorealistic, highly detailed, sharp focus, 60mm macro",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【植物】朝露のクモの巣",
+      "params": {
+        "prompt": "RAW macro photo of a spider web covered in morning dew droplets, each bead reflecting light like tiny lenses, soft golden backlight, dark blurred background, photorealistic, highly detailed, sharp focus, 100mm macro, extreme detail",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1024,
+        "height": 1024,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【植物】白い蘭の接写",
+      "params": {
+        "prompt": "RAW macro photo of a white phalaenopsis orchid in bloom, elegant velvety petals with subtle veins, soft diffused studio light, dark gradient background, photorealistic, highly detailed, sharp focus, 105mm macro, fine art botanical",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【自然】砂漠の砂丘",
+      "params": {
+        "prompt": "RAW photo of vast rolling sand dunes in a desert at dawn, sharp wind-sculpted ridges casting long shadows, warm golden light, clear sky, photorealistic, highly detailed, sharp focus, 24mm wide angle, minimalist landscape photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【自然】南極の氷山",
+      "params": {
+        "prompt": "RAW photo of a towering blue iceberg floating in calm antarctic waters, glistening ice textures, reflections on still sea, soft polar light under overcast sky, photorealistic, highly detailed, sharp focus, 35mm, dramatic landscape photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【自然】熱帯雨林の滝",
+      "params": {
+        "prompt": "RAW photo of a lush tropical rainforest with a cascading waterfall, dense green foliage, mist rising from the pool, soft diffused jungle light, long exposure silky water, photorealistic, highly detailed, sharp focus, 24mm, landscape photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【自然】火山の噴火",
+      "params": {
+        "prompt": "RAW photo of an erupting volcano spewing glowing molten lava and ash plume at night, rivers of orange lava down dark slopes, dramatic smoke lit from below, photorealistic, highly detailed, sharp focus, 70mm telephoto, dramatic landscape photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【自然】青い氷の洞窟",
+      "params": {
+        "prompt": "RAW photo inside a glacier ice cave, smooth translucent blue ice walls glowing with diffused light, frozen ripples and textures, ethereal cold atmosphere, photorealistic, highly detailed, sharp focus, 16mm ultra wide angle, landscape photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【自然】夜光虫の湾",
+      "params": {
+        "prompt": "RAW photo of a coastal bay glowing with blue bioluminescent plankton at night, waves shimmering electric blue along dark sand, starry sky above, long exposure, photorealistic, highly detailed, sharp focus, 20mm wide angle, night landscape photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【自然】鏡張りの塩湖",
+      "params": {
+        "prompt": "RAW photo of a vast salt flat with a thin layer of water creating a perfect mirror reflection of the sky at sunset, hexagonal salt patterns, warm pastel clouds, photorealistic, highly detailed, sharp focus, 24mm wide angle, surreal landscape photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【自然】ラベンダー畑の丘",
+      "params": {
+        "prompt": "RAW photo of rolling lavender fields in Provence at golden hour, neat purple rows converging toward a lone tree, soft warm sunlight, gentle haze, photorealistic, highly detailed, sharp focus, 35mm, golden hour landscape photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【自然】棚田の朝",
+      "params": {
+        "prompt": "RAW photo of terraced rice paddies on a misty mountainside at dawn, water-filled terraces reflecting soft sky, layered green curves, morning fog drifting, photorealistic, highly detailed, sharp focus, 50mm, serene landscape photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【宇宙】星雲の彩り",
+      "params": {
+        "prompt": "deep space astrophotography of a colorful emission nebula, swirling clouds of red and blue interstellar gas, scattered bright stars, fine cosmic dust, ultra high detail, sharp focus, photorealistic, telescope capture, vast and serene",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【宇宙】環を持つ土星",
+      "params": {
+        "prompt": "high resolution astrophotography of the planet Saturn with its detailed ring system, subtle banded cloud textures, soft shadow cast by rings, deep black space background with faint stars, photorealistic, ultra detailed, sharp focus, telescope capture",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1024,
+        "height": 1024,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【宇宙】皆既日食",
+      "params": {
+        "prompt": "RAW photo of a total solar eclipse, glowing white corona radiating around the black moon disc, deep twilight sky, faint stars, dramatic and serene, photorealistic, highly detailed, sharp focus, 600mm telephoto with solar filter, astrophotography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1024,
+        "height": 1024,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【宇宙】極北のオーロラ",
+      "params": {
+        "prompt": "RAW photo of vivid green and purple aurora borealis dancing over a snowy arctic landscape, reflections on a frozen lake, starry night sky, silhouetted pine trees, photorealistic, highly detailed, sharp focus, 14mm ultra wide, night astrophotography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 32,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【気象】落雷の嵐",
+      "params": {
+        "prompt": "RAW photo of a dramatic lightning storm over open plains at night, multiple branching lightning bolts striking the horizon, dark towering thunderclouds, faint city glow, photorealistic, highly detailed, sharp focus, 24mm, long exposure storm photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【食べ物】握り寿司の盛り合わせ",
+      "params": {
+        "prompt": "RAW food photo of an assortment of fresh nigiri sushi on a black slate plate, glistening salmon tuna and shrimp, perfectly shaped rice, garnished with wasabi and ginger, soft directional studio light, photorealistic, highly detailed, sharp focus, 100mm macro, food photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1024,
+        "height": 1024,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【食べ物】鉄鍋のパエリア",
+      "params": {
+        "prompt": "RAW food photo of a traditional Spanish seafood paella in a large iron pan, saffron rice with mussels shrimp and lemon wedges, steam rising, rustic wooden table, warm natural light, photorealistic, highly detailed, sharp focus, 50mm, overhead food photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 1024,
+        "height": 1024,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【飲み物】ラテアートのコーヒー",
+      "params": {
+        "prompt": "RAW photo of a cappuccino with delicate rosetta latte art in a white ceramic cup, creamy microfoam, coffee beans scattered on a wooden table, warm soft window light, shallow depth of field, photorealistic, highly detailed, sharp focus, 85mm, food photography",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, deformed, watermark, signature, text, cartoon, anime, 3d render, painting, oversaturated",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【職業】鍛冶屋",
+      "params": {
+        "prompt": "RAW photo, a rugged blacksmith forging a glowing red horseshoe on an anvil, sparks flying through dim smithy, leather apron, muscular forearms, soot-stained skin, warm forge light, dramatic chiaroscuro, ultra detailed, 8k, sharp focus, professional photography",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【職業】シェフ",
+      "params": {
+        "prompt": "RAW photo, a professional chef flambeing in a busy restaurant kitchen, white double-breasted jacket, flames rising from the pan, steam and motion, stainless steel surroundings, focused expression, cinematic lighting, ultra detailed, 8k, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物】バレリーナ",
+      "params": {
+        "prompt": "RAW photo, an elegant ballerina mid-pirouette on a dim theater stage, flowing white tutu, pointe shoes, graceful extended arms, soft spotlight beam, floating dust motes, motion blur on skirt, ultra detailed, 8k, professional dance photography",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, extra fingers, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物】侍",
+      "params": {
+        "prompt": "RAW photo, a stoic samurai warrior in full lacquered armor, hand resting on katana, standing in a misty bamboo grove at dawn, weathered face, intense gaze, cinematic atmosphere, shallow depth of field, ultra detailed, 8k, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物】芸者",
+      "params": {
+        "prompt": "RAW photo, a graceful geisha in an ornate silk kimono, intricate floral obi, white oshiroi makeup, holding a folding fan, traditional Kyoto wooden interior with paper lanterns, soft warm lighting, ultra detailed, 8k, portrait photography",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【職業】バイオリニスト",
+      "params": {
+        "prompt": "RAW photo, a passionate violinist performing solo under a warm stage spotlight, eyes closed in concentration, formal black attire, polished wooden violin, dark concert hall background, dramatic rim light, ultra detailed, 8k, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, extra fingers, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物】サーファー",
+      "params": {
+        "prompt": "RAW photo, a surfer riding inside a massive barreling wave, spray and turquoise water, late afternoon golden backlight, dynamic action shot, water droplets frozen mid-air, wetsuit, ultra detailed, 8k, sports photography, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物】老夫婦",
+      "params": {
+        "prompt": "RAW photo, an elderly couple sitting together on a wooden porch bench at sunset, holding hands, warm wrinkled smiles, cozy knitted sweaters, soft golden backlight, emotional candid moment, ultra detailed, 8k, documentary portrait photography",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, young, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【職業】漁師",
+      "params": {
+        "prompt": "RAW photo, a weathered old fisherman hauling nets on the deck of a small boat at dawn, yellow oilskin coat, sea spray, grey overcast sky, rough hands, deep wrinkles, atmospheric maritime mood, ultra detailed, 8k, environmental portrait",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【職業】庭師",
+      "params": {
+        "prompt": "RAW photo, an elderly gardener pruning roses in a lush English country garden, straw hat, worn gloves, wicker basket of cuttings, soft morning light filtering through foliage, gentle focused expression, ultra detailed lifestyle photography, 8k",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物】宇宙飛行士の肖像",
+      "params": {
+        "prompt": "RAW photo, close-up portrait of an astronaut in a detailed white spacesuit, reflective gold visor reflecting a nebula, condensation on helmet, dramatic studio lighting on dark background, ultra detailed, 8k, hyperrealistic, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【人物】ハイファッションモデル",
+      "params": {
+        "prompt": "RAW photo, a striking high fashion model posing in an avant-garde structured outfit, bold editorial styling, dramatic studio lighting with colored gels, seamless backdrop, confident pose, sharp eye contact, ultra detailed vogue photography, 8k, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, extra fingers, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【建築】ゴシック大聖堂",
+      "params": {
+        "prompt": "interior of a vast gothic cathedral, soaring ribbed vaults, towering stone columns, intricate rose stained glass windows, colorful light beams piercing through incense haze onto the nave floor, symmetrical perspective, ultra detailed architectural photography, 8k, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, people, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【建築】アールデコの摩天楼",
+      "params": {
+        "prompt": "a majestic art deco skyscraper towering against a clear sky, geometric setbacks, polished chrome spire, ornate stone reliefs, 1930s metropolis grandeur, low angle dramatic view, warm sunlight on facade, ultra detailed architectural photography, 8k",
+        "negative_prompt": "cartoon, anime, painting, illustration, futuristic, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【建築】日本の寺院",
+      "params": {
+        "prompt": "a serene Japanese Buddhist temple with multi-tiered pagoda, curved tiled roofs, vermilion wooden pillars, surrounded by autumn maple trees, mossy stone path, soft morning mist, tranquil atmosphere, ultra detailed photography, 8k, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, people, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【建築】モロッコのリヤド",
+      "params": {
+        "prompt": "interior courtyard of a luxurious Moroccan riad, intricate zellige tile mosaics, carved cedar arches, central fountain, hanging brass lanterns, lush potted palms, warm afternoon light, rich jewel tones, ultra detailed travel photography, 8k",
+        "negative_prompt": "cartoon, anime, painting, illustration, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【建築】ブルータリズム建築",
+      "params": {
+        "prompt": "a monumental brutalist concrete building, raw board-formed concrete, bold geometric cantilevers, deep shadows, overcast moody sky, minimalist composition, stark monochrome tones, ultra detailed architectural photography, 8k, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, ornate, colorful, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 28,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【建築】灯台",
+      "params": {
+        "prompt": "a tall white lighthouse on a rocky cliff at dusk, rotating beam cutting through fog, crashing waves below, dramatic stormy sky with purple clouds, distant horizon, atmospheric coastal scene, ultra detailed photography, 8k, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【建築】温室",
+      "params": {
+        "prompt": "interior of a grand Victorian glasshouse conservatory, ornate white wrought-iron framework, arched glass ceiling, lush tropical foliage, soft diffused daylight, gravel pathway, humid atmosphere with light haze, ultra detailed photography, 8k",
+        "negative_prompt": "cartoon, anime, painting, illustration, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【建築】吊り橋",
+      "params": {
+        "prompt": "a vast suspension bridge spanning a misty bay at blue hour, illuminated cables and towers, reflections on calm water, distant city glow, long exposure light trails, dramatic wide angle, ultra detailed photography, 8k, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【建築】天文台のドーム",
+      "params": {
+        "prompt": "a domed mountaintop observatory at night, open slit revealing a large telescope, swirling starry sky and milky way above, silhouetted against deep blue twilight, long exposure star trails, atmospheric, ultra detailed astrophotography landscape, 8k",
+        "negative_prompt": "cartoon, anime, painting, illustration, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【都市】ベネチアの運河",
+      "params": {
+        "prompt": "a picturesque Venetian canal at golden hour, gondolas moored along weathered pastel buildings, ornate stone bridge, reflections shimmering on the water, warm Mediterranean light, ultra detailed travel photography, 8k, sharp focus",
+        "negative_prompt": "cartoon, anime, painting, illustration, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【都市】活気ある市場",
+      "params": {
+        "prompt": "RAW photo, a bustling outdoor street market at midday, stalls overflowing with colorful textiles and spices, crowds of shoppers, hanging fabric awnings, warm dappled sunlight, vibrant energetic atmosphere, ultra detailed documentary photography, 8k",
+        "negative_prompt": "cartoon, anime, painting, illustration, lowres, worst quality, low quality, bad anatomy, deformed, blurry, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・アールヌーボー】孔雀の貴婦人",
+      "params": {
+        "prompt": "art nouveau illustration of an elegant woman with flowing hair entwined with peacock feathers, ornate decorative border, sinuous organic lines, muted gold and teal palette, Alphonse Mucha style, flat decorative panels, intricate floral motifs, masterpiece",
+        "negative_prompt": "photorealistic, 3d render, photo, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・シュルレアリスム】溶ける時計の砂漠",
+      "params": {
+        "prompt": "surrealist oil painting, melting clocks draped over twisted dead branches in a barren dreamlike desert, distorted perspective, long eerie shadows, soft glowing horizon, Salvador Dali inspired, smooth brushwork, uncanny atmosphere, fine art masterpiece",
+        "negative_prompt": "photo, realistic, 3d render, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 32,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・ポップアート】口紅の女性",
+      "params": {
+        "prompt": "pop art portrait of a glamorous woman applying lipstick, bold ben-day dots, thick black outlines, primary red yellow and blue color blocks, comic halftone shading, Roy Lichtenstein style, flat graphic composition, vibrant masterpiece",
+        "negative_prompt": "photorealistic, 3d render, photo, soft, lowres, worst quality, low quality, deformed, watermark, signature, text",
+        "width": 1024,
+        "height": 1024,
+        "steps": 28,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・スチームパンク】飛行船技師",
+      "params": {
+        "prompt": "steampunk illustration of a goggled engineer aboard a brass airship, intricate clockwork gears, copper pipes and pressure gauges, billowing steam, leather and bronze textures, Victorian retro-futurism, warm sepia tones, highly detailed concept art",
+        "negative_prompt": "photorealistic, photo, modern, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・クレイアニメ】陽気なコックの人形",
+      "params": {
+        "prompt": "claymation style character, a cheerful chubby cook figure made of modeling clay, visible fingerprints and tool marks, soft plasticine textures, stop-motion diorama kitchen set, warm studio lighting, Aardman inspired, charming handcrafted look",
+        "negative_prompt": "photorealistic, photo, 2d, flat, lowres, worst quality, low quality, deformed, watermark, signature, text",
+        "width": 1024,
+        "height": 1024,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・ペーパークラフト】街並みのジオラマ",
+      "params": {
+        "prompt": "paper craft diorama of a charming little town, layered cut cardstock buildings, folded paper trees, visible paper texture and folds, soft shadows between layers, pastel construction paper colors, handmade tilt-shift miniature look, studio lighting",
+        "negative_prompt": "photorealistic, photo, smooth, 3d render, lowres, worst quality, low quality, deformed, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 28,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・ステンドグラス】不死鳥",
+      "params": {
+        "prompt": "stained glass window artwork of a majestic phoenix rising in flames, bold black leading lines, luminous translucent panels of red orange and gold, radiant backlight glowing through glass, intricate mosaic segments, gothic cathedral style, masterpiece",
+        "negative_prompt": "photorealistic, photo, 3d render, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・水墨画】竜と山水",
+      "params": {
+        "prompt": "traditional sumi-e ink wash painting, a coiling oriental dragon emerging from misty mountains, expressive black brush strokes, varied ink tones, abundant negative space, minimalist composition on rice paper, subtle grey washes, zen aesthetic, masterpiece",
+        "negative_prompt": "photorealistic, photo, 3d render, colorful, vibrant, lowres, worst quality, low quality, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・アメコミ】ヒーローの着地",
+      "params": {
+        "prompt": "american comic book art, a heroic figure in a dynamic landing pose on a rooftop, bold inked outlines, dramatic cel shading, halftone dot shadows, vivid saturated colors, action lines, dramatic low angle, classic western superhero comic style, masterpiece",
+        "negative_prompt": "photorealistic, photo, 3d render, soft, muted, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・フィルムノワール】探偵の肖像",
+      "params": {
+        "prompt": "film noir style black and white photo, a brooding detective in a fedora and trench coat lit by harsh venetian blind shadows, cigarette smoke curling, dramatic high contrast chiaroscuro, 1940s atmosphere, moody rain-streaked window, cinematic grain",
+        "negative_prompt": "color, cartoon, anime, painting, 3d render, lowres, worst quality, low quality, bad anatomy, bad hands, deformed, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・メカSF】巨大ロボット",
+      "params": {
+        "prompt": "sci-fi mecha concept art, a towering battle-worn humanoid robot standing in a rain-soaked industrial hangar, intricate mechanical panels and hydraulics, glowing energy core, dramatic spotlight, gritty hard-surface design, highly detailed illustration, cinematic",
+        "negative_prompt": "cute, generic 3d cartoon, smooth toy, photorealistic photo, lowres, worst quality, low quality, deformed, blurry, watermark, signature, text",
+        "width": 832,
+        "height": 1216,
+        "steps": 32,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風・神話幻獣】グリフォン",
+      "params": {
+        "prompt": "epic fantasy digital painting of a majestic griffin perched on a mountain crag, eagle head and lion body, detailed feathers and fur, spread wings against a stormy sky, dramatic god rays, painterly brushwork, heroic scale, concept art masterpiece",
+        "negative_prompt": "photorealistic photo, cartoon, lowres, worst quality, low quality, bad anatomy, deformed, blurry, watermark, signature, text",
+        "width": 1216,
+        "height": 832,
+        "steps": 32,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    }
+  ],
+  "img2img": [
+    {
+      "name": "【画風変換】水彩イラスト風へ",
+      "params": {
+        "prompt": "watercolor painting, soft wash, wet-on-wet bleeding edges, delicate pigment gradients, visible paper texture, light pastel palette, hand-painted illustration, gentle brush strokes, airy and translucent, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, photographic, 3d render, harsh outlines, oversaturated",
+        "denoise": 0.58,
+        "steps": 26,
+        "cfg": 5.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風変換】サイバーパンク・ネオン",
+      "params": {
+        "prompt": "cyberpunk style, neon-lit city, glowing magenta and cyan lights, rain-slicked streets, holographic signage, high contrast, cinematic composition, futuristic ultramodern, volumetric haze, vivid neon reflections, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, dull colors, daylight, rural, flat lighting",
+        "denoise": 0.62,
+        "steps": 28,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風変換】幻想的ファンタジーアート",
+      "params": {
+        "prompt": "epic fantasy concept art, ethereal magical atmosphere, glowing particles, dramatic painterly rendering, rich saturated colors, trending on artstation, intricate detail, dreamlike lighting, digital painting, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, mundane, dull, flat colors, photographic snapshot",
+        "denoise": 0.6,
+        "steps": 28,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風変換】フラットベクター風",
+      "params": {
+        "prompt": "flat vector illustration, clean bold shapes, minimal color palette, crisp geometric forms, solid fills, modern graphic design, simple flat shading, sharp clean edges, poster art, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, photographic, gradients, realistic texture, noise grain",
+        "denoise": 0.65,
+        "steps": 24,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【画風変換】ローポリ・アイソメトリック",
+      "params": {
+        "prompt": "low poly isometric art, faceted polygonal shapes, clean stylized 3d look, soft ambient occlusion, pastel color blocks, minimal geometric scene, game art diorama, crisp render, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, photographic, organic texture, motion blur",
+        "denoise": 0.7,
+        "steps": 26,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【質感】油絵タッチに",
+      "params": {
+        "prompt": "oil painting on canvas, thick impasto brush strokes, visible palette knife texture, rich layered pigments, classical painterly rendering, warm tonal depth, fine art, glossy oil sheen, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, flat shading, digital smoothness, photographic",
+        "denoise": 0.55,
+        "steps": 26,
+        "cfg": 5.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【質感】パステル画タッチ",
+      "params": {
+        "prompt": "soft pastel chalk drawing, powdery blended strokes, gentle matte texture, muted dreamy colors, visible tooth of paper, delicate smudged shading, fine art pastel, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, hard edges, glossy, photographic, high saturation",
+        "denoise": 0.5,
+        "steps": 24,
+        "cfg": 5.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【質感】厚塗りデジタルペイント",
+      "params": {
+        "prompt": "semi-realistic digital painting, painterly rendering, smooth blended brushwork, soft volumetric shading, rich color depth, concept art finish, detailed lighting, illustration, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, flat cel shading, hard outlines, photographic",
+        "denoise": 0.45,
+        "steps": 26,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【質感】レトロフィルム写真風",
+      "params": {
+        "prompt": "vintage analog film photo, 35mm grain, faded warm tones, slight light leak, retro color cast, nostalgic kodak film look, soft halation, cinematic still, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, oversaturated, modern digital clean, cartoon",
+        "denoise": 0.4,
+        "steps": 24,
+        "cfg": 5.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【ライティング】ゴールデンアワー再照明",
+      "params": {
+        "prompt": "golden hour lighting, warm sunset glow, long soft shadows, rim light, atmospheric haze, cinematic warm color grade, sun flare, gentle backlight, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, flat lighting, cold tones, harsh midday sun",
+        "denoise": 0.4,
+        "steps": 24,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【ライティング】青の時間・夜景照明",
+      "params": {
+        "prompt": "blue hour twilight lighting, cool deep blue ambient tones, soft city glow, dusk atmosphere, gentle cinematic contrast, moody evening light, subtle highlights, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, warm daylight, harsh sun, flat lighting",
+        "denoise": 0.42,
+        "steps": 24,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【ライティング】ドラマチック明暗・チアロスクーロ",
+      "params": {
+        "prompt": "dramatic chiaroscuro lighting, strong directional key light, deep shadows, high contrast, single light source, moody cinematic mood, rembrandt lighting, sculpted volumetric depth, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, flat even lighting, washed out, overexposed",
+        "denoise": 0.45,
+        "steps": 26,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【色調】鮮やかビビッドカラーへ",
+      "params": {
+        "prompt": "vibrant vivid color grade, punchy saturated tones, bright cheerful palette, high color contrast, crisp clarity, lively energetic look, clean colorful rendering, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, desaturated, dull, muddy colors, faded",
+        "denoise": 0.38,
+        "steps": 22,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【色調】モノクロ・白黒写真へ",
+      "params": {
+        "prompt": "black and white monochrome, grayscale photography, rich tonal range, fine film grain, dramatic contrast, timeless classic look, deep blacks and clean whites, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, color, oversaturated, sepia, low contrast",
+        "denoise": 0.4,
+        "steps": 24,
+        "cfg": 5.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【ディテール強化】精細化",
+      "params": {
+        "prompt": "highly detailed, intricate fine details, sharp focus, crisp textures, enhanced clarity, ultra detailed rendering, refined surfaces, high definition, absurdres, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, soft focus, smudged, oversmoothed",
+        "denoise": 0.35,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【ディテール強化】肌・質感のリファイン",
+      "params": {
+        "prompt": "refined natural skin texture, subtle pores, soft realistic shading, clean detailed surfaces, smooth tonal transitions, gentle detail enhancement, high quality finish, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, plastic skin, waxy, oversmoothed, blotchy",
+        "denoise": 0.38,
+        "steps": 28,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【線画】鉛筆スケッチへ",
+      "params": {
+        "prompt": "pencil sketch drawing, graphite lines, fine hatching and cross-hatching, monochrome shading, sketchbook texture, hand-drawn pencil strokes, soft pencil shading, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, color, painted, photographic, smooth digital",
+        "denoise": 0.68,
+        "steps": 24,
+        "cfg": 5.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【線画】クリーンなインク線画へ",
+      "params": {
+        "prompt": "clean ink lineart, bold confident outlines, black and white line drawing, crisp inked contours, manga style inking, minimal flat shading, screentone accents, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, color, painterly, photographic, rough sketch",
+        "denoise": 0.7,
+        "steps": 24,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【線画】コミック・アメコミ調へ",
+      "params": {
+        "prompt": "american comic book style, bold ink outlines, halftone dot shading, dynamic cel coloring, high contrast comic art, graphic novel illustration, vivid flat colors, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, photographic, soft gradients, realistic texture",
+        "denoise": 0.65,
+        "steps": 26,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【3DCG】フィギュア風",
+      "params": {
+        "prompt": "pvc figure, anime figurine, glossy plastic surface, studio product shot, clean smooth render, painted figure details, collectible figure on stand, sharp 3d cg, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, flat 2d, sketch, painterly, rough",
+        "denoise": 0.6,
+        "steps": 28,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【3DCG】3Dアニメ映画風",
+      "params": {
+        "prompt": "3d animated movie style, polished 3d cartoon render, soft subsurface shading, rounded stylized forms, cinematic cg lighting, polished smooth surfaces, vivid family-film look, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, flat 2d, photographic, rough sketch, gritty",
+        "denoise": 0.62,
+        "steps": 28,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【3DCG】クレイ・粘土アニメ風",
+      "params": {
+        "prompt": "claymation style, stop motion clay figure, soft matte plasticine texture, visible fingerprint detail, handmade clay sculpt, warm diorama lighting, charming stylized look, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, glossy plastic, photographic, flat 2d, sharp edges",
+        "denoise": 0.68,
+        "steps": 26,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【時代】浮世絵風",
+      "params": {
+        "prompt": "ukiyo-e woodblock print, traditional japanese art, flat bold outlines, limited muted color palette, visible woodgrain texture, edo period style, decorative composition, hokusai inspired, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, photographic, 3d render, modern, smooth gradients",
+        "denoise": 0.7,
+        "steps": 26,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【時代】アールヌーヴォー装飾画風",
+      "params": {
+        "prompt": "art nouveau illustration, ornate decorative linework, flowing organic curves, gold and pastel palette, alphonse mucha style, elegant floral border, flat stylized shading, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, photographic, 3d render, gritty, minimal",
+        "denoise": 0.66,
+        "steps": 26,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【時代】ルネサンス古典絵画風",
+      "params": {
+        "prompt": "renaissance classical oil painting, old master style, warm chiaroscuro, rich glazed pigments, sfumato soft transitions, museum fine art, aged canvas patina, baroque lighting, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, modern, digital, neon, flat shading",
+        "denoise": 0.62,
+        "steps": 28,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【季節】雪景色へ",
+      "params": {
+        "prompt": "winter snow scene, fresh snowfall covering surfaces, cold crisp atmosphere, soft diffused overcast light, frosty white tones, drifting snowflakes, serene snowy mood, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, summer, green foliage, warm sunny, dry ground",
+        "denoise": 0.55,
+        "steps": 26,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【季節】桜舞う春へ",
+      "params": {
+        "prompt": "spring season, blooming cherry blossoms, falling sakura petals, soft warm sunlight, fresh pink and green palette, gentle breeze, cheerful springtime atmosphere, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, winter, snow, barren, dark gloomy",
+        "denoise": 0.55,
+        "steps": 26,
+        "cfg": 6.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【リアル化】写真風",
+      "params": {
+        "prompt": "photorealistic, realistic photography, natural skin and material textures, accurate lighting, shallow depth of field, sharp focus, dslr photo, lifelike detail, 8k uhd, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, anime, cartoon, illustration, painting, 3d render, plastic skin",
+        "denoise": 0.5,
+        "steps": 30,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【アニメ化】セルアニメ調",
+      "params": {
+        "prompt": "anime style, cel shaded, clean lineart, flat vibrant colors, crisp anime illustration, soft cel shading, expressive anime eyes, 1girl, very aesthetic, newest, masterpiece, best quality, absurdres",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, realistic, photographic, 3d render, semi-realistic, sketch",
+        "denoise": 0.6,
+        "steps": 28,
+        "cfg": 7.0,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    },
+    {
+      "name": "【素材化】大理石彫刻風",
+      "params": {
+        "prompt": "white marble sculpture, carved stone statue, smooth polished marble surface, classical sculpting, subtle veining, soft museum lighting, monochrome stone tones, masterpiece, best quality",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra digits, cropped, watermark, signature, text, deformed, mutated, colorful, fabric, skin texture, photographic snapshot",
+        "denoise": 0.75,
+        "steps": 28,
+        "cfg": 6.5,
+        "seed": null,
+        "lora": "",
+        "tiled_vae": false
+      }
+    }
+  ],
+  "pose": [
+    {
+      "name": "【女性・写実】赤いイブニングドレス",
+      "params": {
+        "prompt": "RAW photo, full body portrait of an elegant young woman in a flowing red evening gown, standing pose, fair skin, long wavy hair, delicate makeup, satin fabric with subtle sheen, luxury ballroom background, cinematic lighting, photorealistic, ultra detailed, 8k, sharp focus, professional fashion photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, 3d render",
+        "strength": 0.85,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【女性・写実】オフィスのパンツスーツ",
+      "params": {
+        "prompt": "RAW photo, full body of a confident businesswoman in a tailored navy pantsuit, standing pose, neat ponytail, minimal jewelry, modern office background, soft daylight from windows, photorealistic, ultra detailed, 8k, sharp focus, professional corporate photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, oversaturated",
+        "strength": 0.8,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【女性・写実】夏のサマーワンピース",
+      "params": {
+        "prompt": "RAW photo, full body of a cheerful young woman in a light floral summer dress, standing pose, sun hat, natural makeup, sandy beach and blue sky background, bright natural sunlight, photorealistic, ultra detailed, 8k, sharp focus, lifestyle photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, dark, gloomy",
+        "strength": 0.8,
+        "steps": 24,
+        "seed": null
+      }
+    },
+    {
+      "name": "【男性・写実】ビジネススーツ",
+      "params": {
+        "prompt": "RAW photo, full body of a handsome businessman in a sharp charcoal three-piece suit, standing pose, neat short hair, confident expression, modern city street background, golden hour lighting, photorealistic, ultra detailed, 8k, sharp focus, editorial fashion photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, 3d render",
+        "strength": 0.85,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【男性・写実】レザージャケットの男性",
+      "params": {
+        "prompt": "RAW photo, full body of a rugged man in a black leather jacket and dark jeans, standing pose, short stubble, intense gaze, urban alley with neon signs at night, dramatic moody lighting, photorealistic, ultra detailed, 8k, sharp focus, cinematic portrait",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, blurry",
+        "strength": 0.85,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【男性・写実】タキシードの紳士",
+      "params": {
+        "prompt": "RAW photo, full body of an elegant gentleman in a classic black tuxedo with bow tie, standing pose, slicked-back hair, refined expression, luxurious hotel lobby background, warm chandelier lighting, photorealistic, ultra detailed, 8k, sharp focus, professional photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, 3d render",
+        "strength": 0.85,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カジュアル】デニムスタイル",
+      "params": {
+        "prompt": "RAW photo, full body of a young woman in a casual denim jacket, white t-shirt and blue jeans, standing relaxed pose, sneakers, natural smile, urban park background, soft overcast daylight, photorealistic, ultra detailed, 8k, sharp focus, street style photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, oversaturated",
+        "strength": 0.8,
+        "steps": 24,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カジュアル】ストリートフードコーデ",
+      "params": {
+        "prompt": "RAW photo, full body of a stylish young man in an oversized hoodie, cargo pants and high-top sneakers, standing pose, baseball cap, trendy streetwear, graffiti wall background, urban daylight, photorealistic, ultra detailed, 8k, sharp focus, street fashion photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, blurry",
+        "strength": 0.8,
+        "steps": 24,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カジュアル】ニットセーターの秋コーデ",
+      "params": {
+        "prompt": "RAW photo, full body of a young woman in a cozy oversized knit sweater, long skirt and ankle boots, standing pose, soft wavy hair, warm smile, autumn park with fallen leaves, soft warm sunlight, photorealistic, ultra detailed, 8k, sharp focus, lifestyle photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, dark",
+        "strength": 0.8,
+        "steps": 24,
+        "seed": null
+      }
+    },
+    {
+      "name": "【和装】着物の女性",
+      "params": {
+        "prompt": "RAW photo, full body of a graceful Japanese woman in a traditional silk kimono with floral patterns and obi sash, standing pose, elegant updo hair with kanzashi, soft makeup, traditional Japanese garden background, soft natural light, photorealistic, ultra detailed, 8k, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, modern clothing",
+        "strength": 0.9,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【和装】袴姿の男性",
+      "params": {
+        "prompt": "RAW photo, full body of a dignified Japanese man in a traditional black hakama and haori, standing pose, short neat hair, calm expression, old temple courtyard background, soft natural light, photorealistic, ultra detailed, 8k, sharp focus, traditional portrait",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, modern clothing",
+        "strength": 0.9,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【民族衣装】チャイナドレスの女性",
+      "params": {
+        "prompt": "RAW photo, full body of an elegant woman in a red embroidered qipao cheongsam dress, standing pose, sleek black hair bun, refined makeup, traditional Chinese courtyard with red lanterns, warm ambient light, photorealistic, ultra detailed, 8k, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, modern clothing",
+        "strength": 0.9,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【民族衣装】インドのサリー",
+      "params": {
+        "prompt": "RAW photo, full body of a beautiful woman in a vibrant ornate sari with golden embroidery, standing pose, traditional jewelry and bindi, long dark hair, ornate palace interior background, warm golden lighting, photorealistic, ultra detailed, 8k, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, modern clothing",
+        "strength": 0.9,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【制服】セーラー服の女子学生",
+      "params": {
+        "prompt": "RAW photo, full body of a cheerful teenage girl in a Japanese sailor school uniform with pleated skirt, standing pose, school bag, natural youthful look, school hallway background, soft daylight, photorealistic, ultra detailed, 8k, sharp focus, candid photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, nsfw",
+        "strength": 0.85,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【制服】パイロットの制服",
+      "params": {
+        "prompt": "RAW photo, full body of a professional airline pilot in a crisp navy uniform with captain's hat and epaulettes, standing confident pose, neat hair, airport tarmac with airplane background, bright daylight, photorealistic, ultra detailed, 8k, sharp focus, professional photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration",
+        "strength": 0.85,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【スポーツ】ランニングウェア",
+      "params": {
+        "prompt": "RAW photo, full body of an athletic young woman in modern running gear, fitted leggings and sports top, dynamic standing pose, running shoes, ponytail, sunny outdoor track background, bright natural light, photorealistic, ultra detailed, 8k, sharp focus, sports photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, flabby",
+        "strength": 0.85,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【スポーツ】サッカーユニフォーム",
+      "params": {
+        "prompt": "RAW photo, full body of an energetic male soccer player in a team jersey, shorts and cleats, dynamic standing pose holding a ball, athletic build, green stadium pitch background, bright stadium lighting, photorealistic, ultra detailed, 8k, sharp focus, sports photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration",
+        "strength": 0.85,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【スポーツ】ボクサーのトレーニング",
+      "params": {
+        "prompt": "RAW photo, full body of a muscular boxer in shorts and boxing gloves, athletic fighting stance, sweat on skin, intense expression, gritty boxing gym background, dramatic spotlight, photorealistic, ultra detailed, 8k, sharp focus, dynamic sports photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, soft body",
+        "strength": 0.9,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ダンス】バレリーナ",
+      "params": {
+        "prompt": "RAW photo, full body of a graceful ballerina in a white tutu and pointe shoes, elegant dance pose, slender build, hair in a neat bun, theatrical stage with soft spotlight, dramatic lighting, photorealistic, ultra detailed, 8k, sharp focus, fine art dance photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, broken legs, cartoon, anime, illustration",
+        "strength": 0.95,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ダンス】ヒップホップダンサー",
+      "params": {
+        "prompt": "RAW photo, full body of a cool hip-hop dancer in baggy streetwear, dynamic dance pose mid-move, snapback cap and sneakers, energetic expression, urban warehouse with graffiti, dramatic stage lighting, photorealistic, ultra detailed, 8k, sharp focus, dynamic photography",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, cartoon, anime, illustration, blurry",
+        "strength": 0.95,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ファンタジー】鎧の騎士",
+      "params": {
+        "prompt": "full body of a noble knight in ornate polished steel plate armor, standing heroic pose holding a longsword, flowing cape, determined expression, medieval castle courtyard background, epic dramatic lighting, highly detailed fantasy art, cinematic, photorealistic rendering, 8k, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, plastic armor, modern clothing",
+        "strength": 0.9,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ファンタジー】森のエルフ弓使い",
+      "params": {
+        "prompt": "full body of a graceful elf archer with pointed ears in green and leather ranger attire, standing pose holding an ornate bow, long flowing hair, mystical enchanted forest background, soft magical light filtering through trees, highly detailed fantasy art, cinematic, 8k, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, modern clothing",
+        "strength": 0.9,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ファンタジー】魔法使いの女性",
+      "params": {
+        "prompt": "full body of a mysterious female sorceress in flowing ornate robes with arcane runes, standing pose casting a glowing spell, long hair, magical staff, ancient mystical library background, ethereal blue magical glow, highly detailed fantasy art, cinematic, 8k, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, modern clothing",
+        "strength": 0.9,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【SF】パイロットスーツ",
+      "params": {
+        "prompt": "full body of a futuristic space pilot in a sleek high-tech flight suit with glowing accents, standing confident pose, helmet under arm, sci-fi spaceship hangar background, neon blue ambient lighting, highly detailed sci-fi concept art, cinematic, photorealistic rendering, 8k, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, medieval clothing",
+        "strength": 0.9,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【SF】サイバーパンクの戦士",
+      "params": {
+        "prompt": "full body of a cyberpunk street warrior in a high-tech tactical jacket with cybernetic implants and neon details, standing pose, augmented arm, rainy neon-lit dystopian city street background, vibrant cyberpunk neon lighting, highly detailed concept art, cinematic, 8k, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, medieval clothing",
+        "strength": 0.9,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ヒーロー】特撮スーツ",
+      "params": {
+        "prompt": "full body of a heroic figure in a sleek armored tokusatsu hero suit with glowing visor and emblem, dynamic heroic standing pose, vibrant color scheme, city skyline at dusk background, dramatic backlighting, highly detailed concept art, cinematic, photorealistic rendering, 8k, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, wrinkled costume",
+        "strength": 0.9,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ヒーロー】マント姿のスーパーヒーロー",
+      "params": {
+        "prompt": "full body of a powerful superhero in a form-fitting costume with a flowing cape, confident heroic standing pose, muscular build, emblem on chest, dramatic stormy sky background, epic rim lighting, highly detailed comic concept art, cinematic, photorealistic rendering, 8k, sharp focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers",
+        "strength": 0.9,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【アニメ】制服の少女",
+      "params": {
+        "prompt": "masterpiece, best quality, anime style illustration, full body of a cute teenage girl in a school uniform with blazer and pleated skirt, standing pose, big expressive eyes, twin tails, gentle smile, cherry blossom school courtyard background, soft cel shading, vibrant colors, detailed anime art",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, realistic, photorealistic, 3d, nsfw",
+        "strength": 0.85,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【アニメ】魔法少女",
+      "params": {
+        "prompt": "masterpiece, best quality, anime style illustration, full body of a magical girl in a frilly pastel costume with ribbons and a magic wand, dynamic standing pose, big sparkling eyes, long flowing hair, sparkles and stars background, vibrant colors, soft cel shading, detailed anime art",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, realistic, photorealistic, 3d, nsfw",
+        "strength": 0.85,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【アニメ】メイド服の少女",
+      "params": {
+        "prompt": "masterpiece, best quality, anime style illustration, full body of a charming girl in a classic black and white maid outfit with frilly apron, standing pose, big expressive eyes, headdress, gentle smile, elegant cafe interior background, soft cel shading, vibrant colors, detailed anime art",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, cropped, watermark, signature, text, deformed, disfigured, mutated, extra limbs, fused fingers, realistic, photorealistic, 3d, nsfw",
+        "strength": 0.85,
+        "steps": 26,
+        "seed": null
+      }
+    }
+  ],
+  "face": [
+    {
+      "name": "【証明写真】コーポレート・ヘッドショット",
+      "params": {
+        "prompt": "professional corporate headshot portrait, upper body, confident natural expression, navy blazer over crisp white shirt, clean light gray seamless studio background, soft balanced key and fill lighting with subtle hair light, sharp focus on eyes, shallow depth of field, 85mm portrait lens, photorealistic, high detail skin texture, business professional",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, harsh shadows, casual clothing, cluttered background",
+        "weight": 0.85,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【証明写真】LinkedInプロフィール",
+      "params": {
+        "prompt": "clean professional profile photo, head and shoulders, friendly approachable smile, modern office bokeh background, soft diffused window light, smart casual gray sweater, sharp eyes, natural skin tones, 50mm lens natural perspective, photorealistic, crisp detail",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, harsh shadows, overexposed",
+        "weight": 0.85,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【証明写真】白背景パスポート風",
+      "params": {
+        "prompt": "formal passport style portrait, front facing, neutral expression, plain pure white background, even flat frontal lighting, simple collared shirt, sharp focus, full face visible, photorealistic, clean and clear, high resolution",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, dramatic shadows, tilted angle, sunglasses, hat",
+        "weight": 0.88,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【映画風】ノワール・モノクロ",
+      "params": {
+        "prompt": "dramatic film noir portrait, black and white, close-up face, high contrast chiaroscuro lighting, deep shadows, venetian blind light pattern across face, moody cigarette smoke, 1940s detective atmosphere, cinematic monochrome, 85mm lens, fine film grain, photorealistic",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, colorful, flat lighting, oversaturated",
+        "weight": 0.75,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【映画風】ティール&オレンジ",
+      "params": {
+        "prompt": "cinematic portrait, upper body, intense thoughtful gaze, teal and orange color grading, dramatic rim light separating subject from dark background, anamorphic lens flare, blockbuster movie still aesthetic, shallow depth of field, 85mm lens, film look, ultra detailed, photorealistic",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, flat lighting, washed out colors",
+        "weight": 0.78,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【映画風】ドラマチック・サイドライト",
+      "params": {
+        "prompt": "moody cinematic portrait, close-up face focus, single dramatic side light, half face in shadow, split lighting, dark muted background, somber emotional mood, color graded film still, 85mm lens, fine grain, high detail skin, photorealistic",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, flat even lighting, bright cheerful",
+        "weight": 0.78,
+        "steps": 29,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ファンタジー】エルフの戦士",
+      "params": {
+        "prompt": "fantasy elf warrior portrait, upper body, pointed ears, intricate engraved silver armor, flowing braided hair with leaves, enchanted forest background with bokeh light rays, soft magical golden light, epic heroic mood, highly detailed, digital painting realism, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, modern clothing, plastic look",
+        "weight": 0.72,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ファンタジー】魔法使いの肖像",
+      "params": {
+        "prompt": "fantasy sorcerer portrait, upper body, ornate hooded robe with arcane embroidery, glowing magical runes floating nearby, ancient candlelit library background, warm mystical rim light, swirling spell energy, dramatic fantasy atmosphere, highly detailed, cinematic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, modern clothing, flat lighting",
+        "weight": 0.7,
+        "steps": 31,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ファンタジー】氷の女王/王",
+      "params": {
+        "prompt": "majestic ice royalty portrait, upper body, crystalline crown and frost-covered ornate garments, pale icy blue palette, frozen palace background, cool ethereal rim lighting, delicate snowflakes in air, regal cold expression, highly detailed fantasy art, face focus, photorealistic rendering",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, warm colors, modern clothing",
+        "weight": 0.7,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【SF】宇宙飛行士",
+      "params": {
+        "prompt": "astronaut portrait, upper body, detailed white spacesuit with mission patches, helmet visor reflecting stars and earth, interior of spacecraft background, soft blue panel lighting, focused determined expression, realistic sci-fi, sharp detail, face focus, photorealistic",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, cartoonish, toy look",
+        "weight": 0.78,
+        "steps": 29,
+        "seed": null
+      }
+    },
+    {
+      "name": "【SF】サイバネティック近未来",
+      "params": {
+        "prompt": "futuristic cyborg portrait, close-up face, subtle glowing cybernetic implants along temple, sleek high-tech bodysuit collar, holographic interface reflections, dark sci-fi lab background, cool blue and magenta accent lighting, sharp detailed, cinematic, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, medieval, plastic look",
+        "weight": 0.74,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ネオン】サイバーパンク・ポートレート",
+      "params": {
+        "prompt": "cyberpunk portrait, upper body, neon-soaked rainy night city street, vibrant pink and cyan neon glow on face, reflective wet surfaces, techwear jacket, moody atmospheric haze, cinematic shallow depth of field, 85mm lens, ultra detailed, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, daylight, flat lighting, dull colors",
+        "weight": 0.72,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ネオン】バーの妖艶ライティング",
+      "params": {
+        "prompt": "moody portrait in a neon-lit bar, close-up face, warm red and blue neon reflections, bokeh light spots in background, intimate nightlife atmosphere, soft glowing skin highlights, cinematic color grade, shallow depth of field, 85mm lens, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, daylight, harsh flat lighting",
+        "weight": 0.74,
+        "steps": 29,
+        "seed": null
+      }
+    },
+    {
+      "name": "【季節】桜の下のポートレート",
+      "params": {
+        "prompt": "spring portrait under cherry blossoms, upper body, soft pink sakura petals falling and floating, gentle warm sunlight filtering through branches, dreamy bokeh background, light pastel clothing, serene gentle smile, soft natural light, 85mm lens, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, harsh shadows, winter, dark mood",
+        "weight": 0.8,
+        "steps": 27,
+        "seed": null
+      }
+    },
+    {
+      "name": "【季節】秋の紅葉と黄金光",
+      "params": {
+        "prompt": "autumn portrait in a park, upper body, warm red and golden maple leaves, golden hour backlight, cozy knit scarf and coat, soft glowing rim light through foliage, gentle warm bokeh, natural light, 85mm lens, photorealistic, face focus, high detail",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, cold blue tones, harsh light",
+        "weight": 0.8,
+        "steps": 27,
+        "seed": null
+      }
+    },
+    {
+      "name": "【季節】冬の雪景色ポートレート",
+      "params": {
+        "prompt": "winter portrait in falling snow, upper body, soft snowflakes around face, cozy wool coat and knitted hat, cool soft overcast light with warm cheek glow, snowy bokeh background, rosy complexion, serene mood, natural light, 85mm lens, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, summer, harsh shadows, overexposed",
+        "weight": 0.8,
+        "steps": 27,
+        "seed": null
+      }
+    },
+    {
+      "name": "【作風・油彩】ルネサンス肖像画",
+      "params": {
+        "prompt": "Renaissance oil painting portrait, upper body, in the style of old master painters, rich dark chiaroscuro background, soft warm directional light, period velvet and lace garments, painterly brushwork, fine craquelure texture, classical composition, museum masterpiece, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, modern clothing, photographic, neon colors",
+        "weight": 0.65,
+        "steps": 31,
+        "seed": null
+      }
+    },
+    {
+      "name": "【作風・油彩】バロック印象派",
+      "params": {
+        "prompt": "impressionist oil portrait, upper body, loose expressive visible brushstrokes, vibrant dappled light, soft blurred garden background, warm and cool color interplay, textured impasto paint, painterly atmosphere in the style of classic impressionism, artistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, photorealistic, smooth digital, flat",
+        "weight": 0.64,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【作風・水彩】淡い水彩画",
+      "params": {
+        "prompt": "delicate watercolor painting portrait, upper body, soft flowing washes of color, gentle bleeding edges, light paper texture visible, pastel palette, airy minimal background, loose artistic brushwork, dreamy soft style, hand-painted watercolor illustration, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, photorealistic, harsh outlines, oversaturated, 3d render",
+        "weight": 0.62,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【作風・アニメ】セル画調ポートレート",
+      "params": {
+        "prompt": "anime cel-shaded portrait, upper body, clean bold line art, flat vibrant cel shading, expressive large eyes, soft anime studio background, gentle ambient lighting, modern Japanese animation style, crisp and colorful, high quality anime illustration, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, photorealistic, 3d render, realistic skin texture",
+        "weight": 0.6,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【作風・モノクロ鉛筆】鉛筆デッサン",
+      "params": {
+        "prompt": "detailed graphite pencil sketch portrait, upper body, fine cross-hatching and soft shading, realistic monochrome drawing on textured paper, subtle smudged tones, plain background, expressive hand-drawn linework, fine art pencil illustration, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, color, photorealistic, 3d render",
+        "weight": 0.63,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ファッション】雑誌の表紙風",
+      "params": {
+        "prompt": "high fashion magazine cover portrait, upper body, striking confident pose, designer haute couture outfit, glossy editorial studio lighting with butterfly light, seamless colored backdrop, bold glamorous makeup, vogue editorial aesthetic, sharp ultra detailed, 85mm lens, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, casual clothing, dull lighting, amateur",
+        "weight": 0.78,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ファッション】ストリートスナップ",
+      "params": {
+        "prompt": "street style fashion portrait, upper body, trendy urban streetwear outfit, candid confident attitude, blurred city street background, natural daytime light with soft shadows, contemporary lookbook aesthetic, sharp focus, 50mm lens, photorealistic, face focus, high detail",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, studio backdrop, formal suit, overexposed",
+        "weight": 0.8,
+        "steps": 27,
+        "seed": null
+      }
+    },
+    {
+      "name": "【職業】白衣の医師",
+      "params": {
+        "prompt": "professional portrait of a doctor, upper body, white medical coat over collared shirt with stethoscope, bright clean modern hospital background, soft even clinical lighting, trustworthy confident expression, sharp focus, 50mm lens, photorealistic, high detail, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, dark mood, casual clothing",
+        "weight": 0.82,
+        "steps": 27,
+        "seed": null
+      }
+    },
+    {
+      "name": "【職業】シェフの厨房ポートレート",
+      "params": {
+        "prompt": "portrait of a professional chef, upper body, white chef jacket and apron, busy restaurant kitchen background with warm stainless steel bokeh, soft warm directional light, focused passionate expression, steam in air, sharp detail, 50mm lens, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, formal suit, dark cluttered",
+        "weight": 0.8,
+        "steps": 27,
+        "seed": null
+      }
+    },
+    {
+      "name": "【職業】軍人/パイロット",
+      "params": {
+        "prompt": "portrait of a military fighter pilot, upper body, flight suit with patches, aviator helmet under arm, airfield with jet bokeh in background, dramatic late afternoon sunlight, determined heroic expression, sharp detail, cinematic, 85mm lens, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, casual clothing, flat lighting",
+        "weight": 0.8,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【時代】1920年代ヴィンテージ",
+      "params": {
+        "prompt": "1920s vintage portrait, upper body, art deco glamour styling, finger wave hair and period attire, sepia warm tones, soft vintage studio lighting, classic Gatsby era atmosphere, gentle film grain and slight vignette, nostalgic antique photograph look, 85mm lens, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, modern clothing, neon colors, digital crisp look",
+        "weight": 0.74,
+        "steps": 29,
+        "seed": null
+      }
+    },
+    {
+      "name": "【時代】江戸時代の和装",
+      "params": {
+        "prompt": "Edo period Japanese portrait, upper body, elegant traditional kimono with intricate patterns, ornate hair ornaments, soft warm lantern light, tatami room with shoji screen background, serene dignified expression, refined classical atmosphere, highly detailed, 85mm lens, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, modern clothing, western attire, neon",
+        "weight": 0.74,
+        "steps": 29,
+        "seed": null
+      }
+    },
+    {
+      "name": "【自然光】ゴールデンアワー屋外",
+      "params": {
+        "prompt": "natural light outdoor portrait, upper body, warm golden hour sunlight, soft glowing backlight creating hair rim light, open field with creamy bokeh background, relaxed genuine smile, gentle lens flare, airy summer atmosphere, 85mm lens, shallow depth of field, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, harsh midday shadows, dull flat light, indoor",
+        "weight": 0.82,
+        "steps": 27,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ロウソク】キャンドルライト・レンブラント",
+      "params": {
+        "prompt": "intimate candlelit portrait, close-up face, single warm candle flame illumination, Rembrandt lighting with triangular cheek highlight, deep dark background, soft golden glow on skin, contemplative mood, chiaroscuro, fine detail, 85mm lens, photorealistic, face focus",
+        "negative_prompt": "lowres, worst quality, low quality, bad anatomy, bad hands, deformed face, disfigured, mutated, extra digits, cropped, watermark, signature, text, blurry, bright daylight, flat even lighting, cold tones",
+        "weight": 0.78,
+        "steps": 30,
+        "seed": null
+      }
+    }
+  ],
+  "inpaint": [
+    {
+      "name": "【物体追加】手元に花束",
+      "params": {
+        "prompt": "a vibrant bouquet of fresh flowers held in the hands, roses and eucalyptus, soft natural light, photorealistic, detailed petals, matching the scene perspective and lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, bad hands, extra fingers, seams, visible mask edges, inconsistent lighting, floating object, watermark, signature, text, deformed",
+        "denoise": 0.95,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【物体追加】サングラス",
+      "params": {
+        "prompt": "stylish sunglasses worn on the face, dark reflective lenses, properly fitted on the nose and ears, realistic reflections, matching head angle and lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad anatomy, asymmetric glasses, crooked frame, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.95,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【物体追加】コーヒーカップ",
+      "params": {
+        "prompt": "a ceramic coffee cup with steam rising, sitting on the table surface, photorealistic, accurate shadows and reflections, consistent with surrounding lighting and perspective",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, bad perspective, floating object, missing shadow, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.92,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【物体追加】観葉植物",
+      "params": {
+        "prompt": "a lush green potted houseplant placed in the corner of the room, monstera leaves, photorealistic, natural indoor lighting, soft shadows on the floor, matching scene depth",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, floating object, wrong scale, missing shadow, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.93,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【背景置換】青空と雲",
+      "params": {
+        "prompt": "a bright blue sky with soft fluffy white clouds, clear daylight, realistic atmospheric depth, natural sunlight matching the subject, seamless horizon",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, banding, halo around subject, seams, visible mask edges, inconsistent lighting, color cast, watermark, signature, text, deformed",
+        "denoise": 0.9,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【背景置換】ビーチ",
+      "params": {
+        "prompt": "a tropical sandy beach background with turquoise ocean waves and palm trees, golden hour sunlight, realistic depth of field, soft bokeh, lighting matching the foreground subject",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, halo around subject, harsh cutout edges, seams, visible mask edges, inconsistent lighting, color cast, watermark, signature, text, deformed",
+        "denoise": 0.9,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【背景置換】夜の都市夜景",
+      "params": {
+        "prompt": "a city skyline at night with glowing bokeh lights and illuminated skyscrapers, deep blue evening sky, cinematic ambient lighting matching the subject, realistic depth",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, harsh edges, halo around subject, seams, visible mask edges, inconsistent lighting, color cast, watermark, signature, text, deformed",
+        "denoise": 0.92,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【背景置換】スタジオ無地",
+      "params": {
+        "prompt": "a clean seamless studio backdrop, smooth neutral gray gradient, professional softbox lighting, even illumination, no texture, photographic studio background",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, uneven gradient, harsh edges, halo, seams, visible mask edges, inconsistent lighting, color cast, watermark, signature, text, deformed",
+        "denoise": 0.88,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【除去】不要物を消す",
+      "params": {
+        "prompt": "clean empty background, remove the object and fill seamlessly with surrounding texture, photorealistic continuation of the scene, consistent lighting and color",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, ghosting, leftover object, residual outline, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 1.0,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【除去】人物を消す",
+      "params": {
+        "prompt": "remove the person and reconstruct the background naturally, seamless fill matching surrounding environment, photorealistic, consistent perspective and lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, ghosting, residual silhouette, leftover limbs, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 1.0,
+        "steps": 32,
+        "seed": null
+      }
+    },
+    {
+      "name": "【除去】文字・ロゴを消す",
+      "params": {
+        "prompt": "remove text and logo, fill the area with the underlying surface texture, clean seamless background, photorealistic, matching color and lighting of surroundings",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, leftover letters, faded text, ghosting, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 1.0,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【クリーンアップ】電線を消す",
+      "params": {
+        "prompt": "remove the power lines and cables from the sky, clean uninterrupted sky, fill seamlessly with surrounding sky gradient, photorealistic, consistent lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, leftover wires, thin lines, ghosting, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 1.0,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【レタッチ】肌をなめらかに",
+      "params": {
+        "prompt": "smooth natural skin with even tone, soft retouching, refined complexion, preserve realistic skin texture and pores, natural lighting, photorealistic portrait",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, plastic skin, over-smoothed, waxy, blemishes, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.6,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【レタッチ】シミ・ニキビ除去",
+      "params": {
+        "prompt": "clear skin with blemishes and acne removed, even skin tone, natural texture preserved, subtle retouch, photorealistic, matching surrounding skin color and lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, plastic skin, over-smoothed, discoloration, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.62,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【補正】目を明瞭に",
+      "params": {
+        "prompt": "clear sharp detailed eyes, natural catchlights, well-defined iris and eyelashes, symmetrical, realistic, preserving the original expression and lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, cross-eyed, asymmetric eyes, dead eyes, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.65,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【補正】歯を白く整える",
+      "params": {
+        "prompt": "natural white clean teeth, healthy gums, even smile, realistic enamel texture, subtle correction, photorealistic, matching mouth shape and lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, fake white, uneven teeth, missing teeth, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.65,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【衣装】帽子を追加",
+      "params": {
+        "prompt": "a stylish hat worn on the head, well-fitted, realistic fabric texture and folds, natural shadow on the forehead, matching head angle and scene lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, floating hat, wrong scale, distorted shape, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.85,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【衣装】ジャケットに変更",
+      "params": {
+        "prompt": "wearing a tailored jacket, realistic fabric texture with natural folds and seams, well-fitted to the body, matching pose and lighting, photorealistic clothing",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, distorted body, wrong fit, melted fabric, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.8,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【小物】ネックレスを追加",
+      "params": {
+        "prompt": "an elegant necklace around the neck, delicate gold chain with a pendant, realistic metallic reflections, resting naturally on the skin and collarbone, matching lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, floating jewelry, wrong perspective, dull metal, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.85,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【装飾】壁にアート",
+      "params": {
+        "prompt": "a framed art piece mounted on the wall, abstract painting in a wooden frame, realistic perspective on the wall plane, soft shadow behind the frame, matching room lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, wrong perspective, floating frame, distorted, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.9,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【装飾】壁紙パターン",
+      "params": {
+        "prompt": "decorative patterned wallpaper covering the wall, subtle floral repeating pattern, realistic surface texture, even lighting across the wall, seamless tiling, matching room perspective",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, broken pattern, warped texture, harsh edges, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.85,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【自然】空に鳥を追加",
+      "params": {
+        "prompt": "a flock of birds flying in the distant sky, small silhouettes against the clouds, realistic scale and motion, natural daylight, blending into the atmosphere",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, oversized birds, wrong scale, harsh edges, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.95,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【自然】草むらを追加",
+      "params": {
+        "prompt": "lush green grass and wildflowers in the foreground, realistic blades and natural variation, soft outdoor lighting, ground-level depth, blending with the existing terrain",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, flat texture, wrong scale, harsh edges, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.92,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【自然】水面の反射を追加",
+      "params": {
+        "prompt": "calm water surface with realistic reflections of the scene above, gentle ripples, natural specular highlights, matching the color and lighting of the surroundings",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, wrong reflection, flat water, harsh edges, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.9,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【修復】古写真の欠損補修",
+      "params": {
+        "prompt": "restore the damaged area of an old photograph, reconstruct missing details seamlessly, photorealistic, matching the surrounding tones, grain and lighting of the vintage photo",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, mismatched tone, modern artifacts, ghosting, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.75,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【修復】傷・折れ目を消す",
+      "params": {
+        "prompt": "repair scratches creases and tears in the photo, smooth seamless reconstruction of the underlying image, photorealistic, consistent texture grain and lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, leftover scratches, smudging, ghosting, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.72,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【変更】髪色をブロンドへ",
+      "params": {
+        "prompt": "blonde hair color, natural golden highlights and lowlights, realistic strand detail and shine, preserving the original hairstyle and flow, matching scene lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, unnatural color, flat color, frizzy, color bleed, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.7,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【色】服の色を赤に変更",
+      "params": {
+        "prompt": "the clothing recolored to a rich vivid red, preserving the original fabric texture folds and shadows, realistic material shading, matching scene lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, flat color, color bleed onto skin, lost texture, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.68,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【質感】錆びた金属に",
+      "params": {
+        "prompt": "weathered rusty metal surface, orange-brown corrosion and oxidation, rough pitted texture, realistic aged metallic patina, matching the object shape and lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, flat texture, clean metal, painted look, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.75,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【質感】木目に変更",
+      "params": {
+        "prompt": "natural wood grain surface, warm brown timber texture with visible grain lines and knots, realistic matte finish, matching the object shape and scene lighting",
+        "negative_prompt": "lowres, worst quality, low quality, jpeg artifacts, blurry, flat texture, plastic look, repeating pattern, seams, visible mask edges, inconsistent lighting, watermark, signature, text, deformed",
+        "denoise": 0.73,
+        "steps": 28,
+        "seed": null
+      }
+    }
+  ],
+  "i2v": [
+    {
+      "name": "【カメラ】ゆっくりズームイン",
+      "params": {
+        "prompt": "slow steady camera push-in from a medium shot toward the subject, gradually closing distance, subtle depth of field shift, soft cinematic lighting, calm and intimate atmosphere",
+        "length": 81,
+        "fps": 24,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カメラ】ゆっくりズームアウト",
+      "params": {
+        "prompt": "slow camera pull-back, gradually revealing the wider surroundings, expanding the frame, smooth controlled motion, gentle ambient light, contemplative cinematic mood",
+        "length": 81,
+        "fps": 24,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カメラ】左へパン",
+      "params": {
+        "prompt": "smooth camera pan from right to left across the scene, steady horizontal sweep at a controlled pace, parallax between foreground and background, soft natural light, cinematic realism",
+        "length": 49,
+        "fps": 16,
+        "steps": 22,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カメラ】右へパン",
+      "params": {
+        "prompt": "smooth camera pan from left to right across the scene, steady horizontal glide, gentle parallax revealing new details, balanced exposure, calm cinematic atmosphere",
+        "length": 49,
+        "fps": 16,
+        "steps": 22,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カメラ】上へチルト",
+      "params": {
+        "prompt": "camera tilts upward slowly, following the line of sight from the base toward the sky, steady controlled motion, soft volumetric light, awe-inspiring cinematic mood",
+        "length": 49,
+        "fps": 16,
+        "steps": 23,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カメラ】下へチルト",
+      "params": {
+        "prompt": "camera tilts downward gently, revealing the ground and lower details, slow steady descent of the lens, soft diffused lighting, quiet and serene atmosphere",
+        "length": 49,
+        "fps": 16,
+        "steps": 23,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カメラ】被写体を周回",
+      "params": {
+        "prompt": "smooth orbital shot, camera arcs slowly clockwise around the subject keeping it centered, gradual reveal of new angles, soft cinematic key light, dramatic immersive mood",
+        "length": 121,
+        "fps": 24,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カメラ】360度回り込み",
+      "params": {
+        "prompt": "slow 360 degree orbital camera move circling the subject from front to back and around, fluid continuous motion, depth and parallax, dramatic cinematic lighting, epic atmosphere",
+        "length": 121,
+        "fps": 24,
+        "steps": 30,
+        "seed": null
+      }
+    },
+    {
+      "name": "【カメラ】手持ち風の揺れ",
+      "params": {
+        "prompt": "handheld camera with subtle natural tremor and slight sway, documentary-style realism, gentle reframing, motion blur, grainy cinematic texture, raw immersive feeling",
+        "length": 81,
+        "fps": 24,
+        "steps": 24,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ドリー】手前から奥へ",
+      "params": {
+        "prompt": "camera dollies forward through the scene from foreground toward the background, steady tracking motion, deep perspective with parallax layers, soft directional light, cinematic depth",
+        "length": 81,
+        "fps": 24,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ドリー】奥から手前へ",
+      "params": {
+        "prompt": "camera dollies backward, pulling away from the subject toward the foreground, smooth steady retreat, expanding sense of space, gentle ambient lighting, reflective cinematic mood",
+        "length": 81,
+        "fps": 24,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ドリー】被写体を追従",
+      "params": {
+        "prompt": "tracking shot, the camera follows the subject smoothly through space at a steady pace, maintaining framing while the background slides by, soft natural light, dynamic cinematic feel",
+        "length": 81,
+        "fps": 24,
+        "steps": 25,
+        "seed": null
+      }
+    },
+    {
+      "name": "【自然】風になびく髪",
+      "params": {
+        "prompt": "gentle camera push-in, hair and clothes sway softly in a light breeze, strands drifting and settling, fabric rippling, soft warm rim light, dreamy and serene atmosphere",
+        "length": 81,
+        "fps": 24,
+        "steps": 24,
+        "seed": null
+      }
+    },
+    {
+      "name": "【自然】波打ち際",
+      "params": {
+        "prompt": "static cinematic shot, waves softly lapping and rolling onto the shore, foam spreading and receding, water glistening, gentle reflections, calm and peaceful coastal atmosphere",
+        "length": 121,
+        "fps": 24,
+        "steps": 27,
+        "seed": null
+      }
+    },
+    {
+      "name": "【自然】ゆらめく炎",
+      "params": {
+        "prompt": "slow camera push-in, flames flickering and dancing, firelight wavering with warm glow, sparks rising gently into the air, soft ambient shadows, intimate cozy atmosphere",
+        "length": 81,
+        "fps": 24,
+        "steps": 24,
+        "seed": null
+      }
+    },
+    {
+      "name": "【自然】木漏れ日と揺れる葉",
+      "params": {
+        "prompt": "subtle handheld camera, leaves and foliage swaying gently in the breeze, dappled sunlight flickering through branches, soft light beams shifting, tranquil natural mood",
+        "length": 81,
+        "fps": 16,
+        "steps": 23,
+        "seed": null
+      }
+    },
+    {
+      "name": "【自然】立ちのぼる湯気",
+      "params": {
+        "prompt": "static shot, steam and vapor rising and curling slowly upward, soft swirling tendrils dispersing in the air, warm backlight catching the mist, quiet serene atmosphere",
+        "length": 49,
+        "fps": 16,
+        "steps": 22,
+        "seed": null
+      }
+    },
+    {
+      "name": "【人物】振り向いて微笑む",
+      "params": {
+        "prompt": "slow camera push-in, the person turns their head toward the camera, then smiles softly, eyes brightening, hair shifting with the motion, warm soft light, intimate emotional mood",
+        "length": 81,
+        "fps": 24,
+        "steps": 25,
+        "seed": null
+      }
+    },
+    {
+      "name": "【人物】まばたきと呼吸",
+      "params": {
+        "prompt": "static close-up shot, the person breathes gently with subtle chest movement, blinks naturally, small micro-expressions and slight head tilt, soft diffused light, calm lifelike realism",
+        "length": 49,
+        "fps": 24,
+        "steps": 24,
+        "seed": null
+      }
+    },
+    {
+      "name": "【人物】歩いて近づく",
+      "params": {
+        "prompt": "the person walks forward toward the camera, stops, then tilts their head slightly, confident steady pace, camera holds a medium shot, soft natural light, understated cinematic realism",
+        "length": 121,
+        "fps": 24,
+        "steps": 27,
+        "seed": null
+      }
+    },
+    {
+      "name": "【人物】髪をかきあげる仕草",
+      "params": {
+        "prompt": "gentle camera push-in, the person slowly raises a hand and brushes hair away from their face, then lowers it, graceful unhurried motion, soft warm light, elegant intimate mood",
+        "length": 81,
+        "fps": 24,
+        "steps": 25,
+        "seed": null
+      }
+    },
+    {
+      "name": "【動物】走る犬",
+      "params": {
+        "prompt": "dynamic tracking shot, the dog runs forward across the frame, legs bounding, ears and fur flowing in the wind, camera following at a steady pace, bright natural light, lively energetic mood",
+        "length": 81,
+        "fps": 24,
+        "steps": 25,
+        "seed": null
+      }
+    },
+    {
+      "name": "【動物】羽ばたく鳥",
+      "params": {
+        "prompt": "slow camera tilt up, the bird spreads its wings and flaps, lifting off into the air, feathers catching the light, smooth takeoff motion, soft sky backlight, graceful uplifting atmosphere",
+        "length": 81,
+        "fps": 24,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【乗り物】走行する車",
+      "params": {
+        "prompt": "tracking shot alongside the car as it drives forward at speed, wheels spinning, motion-blurred road and scenery streaking past, low angle, dramatic cinematic lighting, energetic mood",
+        "length": 81,
+        "fps": 24,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【乗り物】離陸する飛行機",
+      "params": {
+        "prompt": "camera pans to follow the airplane as it accelerates and lifts off the runway, nose rising, smooth ascent into the sky, sweeping cinematic motion, soft golden light, epic atmosphere",
+        "length": 121,
+        "fps": 24,
+        "steps": 27,
+        "seed": null
+      }
+    },
+    {
+      "name": "【天候】降りしきる雪",
+      "params": {
+        "prompt": "static cinematic shot, snow falling steadily and drifting through the air, flakes swirling gently in the breeze, soft cold light, frost-covered surfaces, quiet hushed winter atmosphere",
+        "length": 121,
+        "fps": 24,
+        "steps": 26,
+        "seed": null
+      }
+    },
+    {
+      "name": "【天候】たなびく雲(タイムラプス)",
+      "params": {
+        "prompt": "static wide shot, time-lapse of clouds streaming rapidly across the sky, shifting light and shadow sweeping over the landscape, sun arcing, fast flowing motion, dramatic cinematic scale",
+        "length": 121,
+        "fps": 24,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【天候】降りそそぐ雨",
+      "params": {
+        "prompt": "slow camera push-in, rain falling steadily, droplets streaking down and splashing on wet surfaces, ripples spreading in puddles, reflections shimmering, moody atmospheric cinematic light",
+        "length": 81,
+        "fps": 24,
+        "steps": 25,
+        "seed": null
+      }
+    },
+    {
+      "name": "【ファンタジー】漂う魔法の粒子",
+      "params": {
+        "prompt": "slow orbital camera move, glowing magical particles and sparks drifting and floating through the air, soft luminous trails swirling, faint blue mist hanging, ethereal dreamy mysterious atmosphere",
+        "length": 121,
+        "fps": 24,
+        "steps": 28,
+        "seed": null
+      }
+    },
+    {
+      "name": "【雰囲気】スローモーション",
+      "params": {
+        "prompt": "slow-motion glide with subtle handheld tremor, the subject moves in graceful slowed motion, hair and fabric drifting languidly, backlight and soft bokeh, dreamy nostalgic cinematic mood",
+        "length": 121,
+        "fps": 24,
+        "steps": 28,
+        "seed": null
+      }
+    }
+  ],
+  "flipbook": [
+    {
+      "name": "【歩行】横向きに歩く子猫",
+      "params": {
+        "prompt": "a cute cartoon kitten walking from left to right across a sunny meadow, side view, toon shading, anime style, legs moving in a steady walking rhythm, tail swaying gently, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【歩行】街を歩く少女",
+      "params": {
+        "prompt": "an anime girl in a yellow dress walking calmly along a city sidewalk, side view, toon shaded cartoon style, steady walking motion, hair bouncing slightly with each step, soft daylight, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【歩行】のしのし歩くクマ",
+      "params": {
+        "prompt": "a chubby cartoon bear walking slowly through a forest, side view, toon shading, anime style, heavy steady steps, belly bouncing slightly, dappled sunlight, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 6,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【走行】全力疾走するキツネ",
+      "params": {
+        "prompt": "a cartoon fox running fast from left to right across a grassy field, side view, toon shaded anime style, legs in quick running motion, tail streaming behind, motion lines, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 10,
+        "format": "mp4",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【走行】駆け抜ける少年",
+      "params": {
+        "prompt": "an energetic anime boy running across a beach at sunset, side view, toon shaded cartoon style, fast running motion, arms pumping, hair blown back by speed, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 10,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【自然】風に揺れるヒマワリ",
+      "params": {
+        "prompt": "a single bright sunflower swaying gently in a soft breeze, anime style, toon shading, blue sky background, petals and leaves rustling, smooth swaying motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "apng",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【自然】静かに降る雨",
+      "params": {
+        "prompt": "steady rain falling over a quiet cartoon street with puddles, anime style, toon shading, raindrops streaking downward, soft ripples on the ground, overcast mood, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【自然】舞い散る落ち葉",
+      "params": {
+        "prompt": "autumn leaves drifting and falling through a calm park scene, anime style, toon shading, orange and red maple leaves floating down on a light wind, golden afternoon light, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【自然】流れ落ちる滝",
+      "params": {
+        "prompt": "a cartoon waterfall cascading down mossy rocks into a clear pool, anime style, toon shading, water flowing downward continuously, mist rising, lush green forest, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 10,
+        "format": "mp4",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【自然】流れる雲",
+      "params": {
+        "prompt": "fluffy white clouds drifting slowly across a bright blue sky over a green hill, anime style, toon shading, clouds moving steadily from right to left, peaceful daytime, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 6,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【自然】静かに降る雪",
+      "params": {
+        "prompt": "soft snow falling gently over a quiet cartoon village at night, anime style, toon shading, snowflakes drifting downward, warm glowing windows, calm winter atmosphere, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 6,
+        "format": "apng",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【空】揺らめくオーロラ",
+      "params": {
+        "prompt": "a vivid green and purple aurora rippling across a starry night sky above snowy mountains, anime style, toon shading, the lights waving and shifting slowly, reflections on snow, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "mp4",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【空】またたく星空",
+      "params": {
+        "prompt": "a deep blue night sky full of twinkling stars over a calm silhouette of hills, anime style, toon shading, stars gently shimmering and twinkling, soft milky way glow, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【空】色づく夕焼け空",
+      "params": {
+        "prompt": "a glowing sunset sky with orange and pink clouds slowly drifting over a calm sea, anime style, toon shading, gentle color gradients shifting, clouds moving softly, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 6,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【エフェクト】きらめくキラキラ",
+      "params": {
+        "prompt": "magical golden sparkles shimmering and twinkling against a soft pastel background, anime style, toon shading, glittering particles pulsing and glowing, dreamy bokeh, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 10,
+        "format": "gif",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【エフェクト】回転する魔法陣",
+      "params": {
+        "prompt": "a glowing blue magic circle rotating slowly on the ground, anime style, toon shading, runes and symbols spinning, soft particles rising, mystical light, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 10,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【エフェクト】立ちのぼる煙",
+      "params": {
+        "prompt": "a thin column of soft smoke rising and curling upward from a small campfire, anime style, toon shading, smoke swirling gently as it ascends, dark forest background, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【エフェクト】夜空の花火",
+      "params": {
+        "prompt": "colorful fireworks bursting and sparkling across a dark night sky over a city skyline, anime style, toon shading, bright bursts blooming and fading, glowing trails, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 10,
+        "format": "mp4",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【エフェクト】ゆらめく炎",
+      "params": {
+        "prompt": "a single candle flame flickering and dancing in the dark, anime style, toon shading, warm orange glow wavering softly, subtle smoke at the tip, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 12,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 10,
+        "format": "gif",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【ループ】回転するコイン",
+      "params": {
+        "prompt": "a shiny golden coin spinning around its vertical axis on a flat surface, anime style, toon shading, coin rotating smoothly with glints of light, soft shadow beneath, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 12,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【ループ】弾むボール",
+      "params": {
+        "prompt": "a glossy red rubber ball bouncing up and down on a wooden floor, anime style, toon shading, ball squashing slightly on impact and rebounding, soft shadow following it, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 12,
+        "format": "gif",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【ループ】揺れる振り子",
+      "params": {
+        "prompt": "a brass pendulum swinging steadily back and forth inside an antique clock, anime style, toon shading, smooth even swinging arc, warm wooden interior, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【ループ】回る観覧車",
+      "params": {
+        "prompt": "a colorful ferris wheel turning slowly at an amusement park at dusk, anime style, toon shading, the wheel rotating steadily with glowing lights, soft evening sky, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "apng",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【仕草】手を振る女の子",
+      "params": {
+        "prompt": "a cheerful anime girl smiling and waving her hand at the viewer, toon shaded cartoon style, waving motion back and forth, soft pastel background, gentle expression, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 12,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【仕草】風になびく髪",
+      "params": {
+        "prompt": "a close up of an anime girl with long hair flowing in a gentle wind, toon shaded cartoon style, hair strands swaying softly to the side, calm expression, soft sky background, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "apng",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【仕草】まばたきする少女",
+      "params": {
+        "prompt": "a close up portrait of a cute anime girl blinking her eyes slowly, toon shaded cartoon style, eyelids closing and opening gently, soft cheeks, pastel background, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 12,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【仕草】すやすや眠る猫の呼吸",
+      "params": {
+        "prompt": "a sleeping cartoon cat curled up on a cushion, breathing slowly and steadily, anime style, toon shading, belly rising and falling gently, cozy warm room, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 6,
+        "format": "gif",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【仕草】尻尾を振る猫",
+      "params": {
+        "prompt": "a content cartoon cat sitting and swishing its tail back and forth, anime style, toon shading, tail swaying side to side, ears twitching slightly, sunny windowsill, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 12,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": true
+      }
+    },
+    {
+      "name": "【乗り物】街を走る車",
+      "params": {
+        "prompt": "a cute cartoon car driving along a city road from left to right, side view, anime style, toon shading, wheels spinning, background buildings passing by, sunny day, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 10,
+        "format": "gif",
+        "pingpong": false
+      }
+    },
+    {
+      "name": "【乗り物】波に揺れる船",
+      "params": {
+        "prompt": "a small cartoon sailboat rocking gently on calm ocean waves, side view, anime style, toon shading, boat tilting softly back and forth, sail fluttering, blue sky, smooth motion, seamless loop, masterpiece, best quality, highly detailed",
+        "negative_prompt": "flickering, distorted, morphing artifacts, lowres, worst quality, low quality, bad anatomy, bad hands, extra limbs, blurry, jpeg artifacts, watermark, signature, text, grid, panels, multiple characters",
+        "frames": 16,
+        "steps": 8,
+        "cfg": 1.8,
+        "seed": null,
+        "fps": 8,
+        "format": "gif",
+        "pingpong": true
+      }
+    }
+  ]
+}

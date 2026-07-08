@@ -1,0 +1,3 @@
+# pnpm ワークスペース定義。フロントエンド(Tauriアプリ)を apps 配下に置く。
+packages:
+  - "apps/*"

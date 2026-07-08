@@ -1,0 +1,997 @@
+/* Image Creator Studio フロントエンドのスタイル(ダークテーマ)。 */
+:root {
+  --bg: #0f1117;
+  --bg-elev: #171a23;
+  --bg-elev2: #1e222d;
+  --border: #2a2f3a;
+  --text: #e6e8ee;
+  --text-dim: #9aa3b2;
+  --accent: #6d8bff;
+  --accent-2: #9a6dff;
+  --ok: #3ecf8e;
+  --warn: #e0a23c;
+  --err: #e5575f;
+  --radius: 10px;
+
+  font-family: "Segoe UI", Inter, system-ui, sans-serif;
+  font-size: 15px;
+  color: var(--text);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* ===== ヘッダー ===== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 52px;
+  padding: 0 16px;
+  background: var(--bg-elev);
+  border-bottom: 1px solid var(--border);
+  flex: none;
+}
+
+.brand {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.brand-mark {
+  color: var(--accent);
+  margin-right: 6px;
+}
+
+/* ===== 初回セットアップ/接続待ち(全画面) ===== */
+.setup-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: var(--bg);
+  padding: 24px;
+}
+
+.setup-card {
+  width: 100%;
+  max-width: 460px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  text-align: center;
+}
+
+.setup-card .brand {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.setup-spinner {
+  width: 34px;
+  height: 34px;
+  margin: 8px auto 18px;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: setup-spin 0.9s linear infinite;
+}
+
+@keyframes setup-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.setup-title {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.setup-title.error {
+  color: var(--err);
+}
+
+.setup-message {
+  margin: 0;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.setup-hint {
+  margin: 16px 0 0;
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--text-dim);
+}
+
+.dot.ready {
+  background: var(--ok);
+  box-shadow: 0 0 8px var(--ok);
+}
+
+.dot.connecting {
+  background: var(--warn);
+}
+
+.dot.error {
+  background: var(--err);
+}
+
+/* ===== VRAMゲージ ===== */
+.vram {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vram-name {
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vram-bar {
+  width: 120px;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--bg-elev2);
+  overflow: hidden;
+}
+
+.vram-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  transition: width 0.4s;
+}
+
+.vram-text {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ===== 本体 ===== */
+.body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+/* ===== サイドバー ===== */
+.sidebar {
+  width: 200px;
+  flex: none;
+  padding: 10px;
+  background: var(--bg-elev);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  /* ナビ項目が増えても(ウィンドウが低いと)最下部の項目が見切れないよう、必要時のみ縦スクロールする。 */
+  overflow-y: auto;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-dim);
+  cursor: pointer;
+  font-size: 14px;
+  text-align: left;
+  width: 100%;
+}
+
+.nav-item:hover {
+  background: var(--bg-elev2);
+  color: var(--text);
+}
+
+.nav-item.active {
+  background: linear-gradient(90deg, rgba(109, 139, 255, 0.18), rgba(154, 109, 255, 0.1));
+  color: var(--text);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.nav-icon {
+  font-size: 18px;
+  width: 22px;
+  text-align: center;
+}
+
+/* 対応モデル未導入で利用できない画面のナビ項目 */
+.nav-item {
+  flex-wrap: wrap;
+}
+
+.nav-item:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.nav-item:disabled:hover {
+  background: transparent;
+  color: var(--text-dim);
+}
+
+.nav-req {
+  flex-basis: 100%;
+  padding-left: 32px;
+  font-size: 10px;
+  line-height: 1.3;
+  color: var(--warn);
+}
+
+/* 生成系画面と、常時有効なユーティリティ群(ファイル/モデル管理/設定)の境界の区切り線 */
+.nav-divider {
+  height: 1px;
+  margin: 6px 8px;
+  background: var(--border);
+}
+
+/* ===== メイン ===== */
+.main {
+  flex: 1;
+  min-width: 0;
+  overflow: auto;
+  padding: 24px 28px;
+}
+
+.view {
+  /* アプリ(ウィンドウ)幅に応じて内部表示領域も広げる。固定 max-width で頭打ちにしない。 */
+  width: 100%;
+}
+
+.view-title {
+  font-size: 22px;
+  margin: 0 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.view-icon {
+  font-size: 22px;
+}
+
+.view-desc {
+  color: var(--text-dim);
+  margin: 0 0 20px;
+}
+
+/* ===== カード ===== */
+.card {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+
+.card-title {
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+
+.card.notice {
+  color: var(--text-dim);
+}
+
+.card.error {
+  border-color: var(--err);
+  color: #ffb8bc;
+}
+
+/* ===== key-value リスト ===== */
+.kv {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.kv li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.kv li:last-child {
+  border-bottom: none;
+}
+
+.kv span {
+  color: var(--text-dim);
+}
+
+.kv b {
+  font-weight: 500;
+  text-align: right;
+}
+
+/* ===== モデル管理 ===== */
+.model-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}
+
+.model-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.model-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.model-name {
+  font-weight: 600;
+}
+
+.model-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.model-desc {
+  color: var(--text-dim);
+  font-size: 13px;
+  margin: 0;
+  flex: 1;
+}
+
+.model-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.model-sub {
+  color: var(--text-dim);
+  font-size: 12px;
+}
+
+/* ===== バッジ ===== */
+.badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-elev2);
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+.badge.ok {
+  color: var(--ok);
+}
+
+.badge.warn {
+  color: var(--warn);
+}
+
+.badge.accent {
+  color: var(--accent);
+}
+
+.badge.screen {
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  background: transparent;
+}
+
+/* ===== モデル管理: 画面フィルタ / 対応画面タグ ===== */
+.model-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding: 10px 14px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.model-filter-label {
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.model-filter-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.model-filter-item input {
+  width: auto;
+  cursor: pointer;
+}
+
+.model-screens {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.model-screens-label {
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+/* ===== ファイル画面 ===== */
+.files-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.files-dir {
+  font-size: 12px;
+  color: var(--text-dim);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.files-dir code {
+  color: var(--text);
+  word-break: break-all;
+}
+
+.files-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+}
+
+.file-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.file-thumb {
+  background: var(--bg);
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.file-thumb img,
+.file-thumb video {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.file-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+}
+
+.file-info .file-name {
+  font-size: 12px;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-sub {
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.file-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 10px 10px;
+}
+
+/* ファイル選択(ネイティブダイアログ) */
+.file-pick {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.file-pick-name {
+  font-size: 12px;
+  color: var(--text-dim);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 生成に使われたシードの表示 */
+.used-seed {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.used-seed b {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  word-break: break-all;
+}
+
+.used-seed button {
+  border: 1px solid var(--border);
+  background: var(--bg-elev2);
+  color: var(--text);
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-size: 11px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.used-seed button:hover {
+  border-color: var(--accent);
+}
+
+/* ===== ボタン ===== */
+.btn {
+  border: 1px solid var(--border);
+  background: var(--bg-elev2);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 7px 14px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.btn.accent {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  border-color: transparent;
+  color: #fff;
+}
+
+.btn.danger {
+  color: var(--err);
+}
+
+.row-gap {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.setup-progress {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.ok-text {
+  color: var(--ok);
+}
+
+.warn-text {
+  color: var(--warn);
+}
+
+.error-text {
+  color: var(--err);
+}
+
+.field-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.field-check input {
+  width: auto;
+}
+
+/* ===== プリセットバー ===== */
+.preset-bar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  padding: 8px 10px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.preset-bar select,
+.preset-bar input {
+  background: var(--bg-elev2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  padding: 5px 8px;
+  font-size: 13px;
+}
+
+.preset-bar .btn {
+  padding: 5px 12px;
+}
+
+/* ===== プロンプト生成(ローカルLLM)入力欄 ===== */
+.prompt-composer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 10px;
+  background: var(--bg-elev);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+}
+
+.prompt-composer textarea {
+  resize: vertical;
+}
+
+.prompt-composer-foot {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.prompt-composer-head {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.prompt-composer-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.prompt-composer-head select {
+  background: var(--bg-elev2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.prompt-composer-note {
+  font-size: 12px;
+  color: var(--text-dim);
+  margin: 0;
+}
+
+/* 設定画面: LLMランタイム導入セクション */
+.llm-runtime {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+  padding: 10px;
+  background: var(--bg-elev2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+/* ローカルLLM 使用モデルの選択(設定画面) */
+.llm-select {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+/* ===== シード入力 + ランダム ===== */
+.seed-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.seed-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.btn-icon {
+  border: 1px solid var(--border);
+  background: var(--bg-elev2);
+  border-radius: 6px;
+  color: var(--text);
+  cursor: pointer;
+  padding: 5px 9px;
+  font-size: 14px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.btn-icon:hover {
+  border-color: var(--accent);
+}
+
+/* ===== ダウンロード進捗 ===== */
+.model-progress {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--bg-elev2);
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.model-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  transition: width 0.3s;
+}
+
+.model-progress-text {
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+/* ダウンロード失敗などのエラー文言は赤(--err)で強調する。span は
+   `model-progress-text error-text` の2クラスを持つが、単体の .error-text(赤)より
+   後に定義される .model-progress-text(薄灰)が同一詳細度で色を上書きしてしまう。
+   複合セレクタ(詳細度が高い)で赤を確実に適用する。モデル管理・設定のLLM管理の
+   両方のダウンロード失敗文言に効く。 */
+.model-progress-text.error-text {
+  color: var(--err);
+}
+
+/* ===== 生成画面 ===== */
+.gen-layout {
+  display: grid;
+  /* フォーム列はウィンドウ幅に応じて広がり(シード等の長い値も収まる)、結果列(1fr)は残り全幅。 */
+  grid-template-columns: minmax(340px, 520px) 1fr;
+  gap: 16px;
+}
+
+.gen-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.field input,
+.field textarea,
+.field select {
+  background: var(--bg-elev2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  padding: 7px 9px;
+  font-size: 13px;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+/* 入力欄の補足説明(高速化LoRAの品質トレードオフ等)。ラベルより控えめな小さめ薄字。 */
+.field-note {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--text-dim);
+  opacity: 0.85;
+}
+
+.field-row {
+  display: flex;
+  gap: 8px;
+}
+
+.field-row .field {
+  flex: 1;
+  min-width: 0;
+}
+
+.gen-result {
+  min-height: 320px;
+}
+
+/* パラパラ動画: 結果列(アニメ＋コマ画像)を縦に積む。 */
+.flip-results {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.result-grid {
+  display: grid;
+  /* auto-fit にすることで、画像が1枚のときは空きトラックが詰められ、結果列いっぱいに
+     大きく表示される。複数枚(バッチ)のときは minmax(220px,1fr) で自動的に折り返す。 */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+}
+
+.result-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  /* 透過画像(背景除去結果など)の透明部分を市松模様で示し、除去できているか一目で分かるようにする。
+     不透明な画像/動画では内容が全面を覆うため市松は見えず、他画面の見た目には影響しない。 */
+  background-color: var(--bg-elev2);
+  background-image:
+    linear-gradient(45deg, var(--border) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--border) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--border) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--border) 75%);
+  background-size: 20px 20px;
+  background-position:
+    0 0,
+    0 10px,
+    10px -10px,
+    -10px 0;
+}
+
+@media (max-width: 900px) {
+  .gen-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== ヘルプ画面 ===== */
+.help-p {
+  margin: 0 0 12px;
+  line-height: 1.7;
+}
+.help-p:last-child {
+  margin-bottom: 0;
+}
+.help-note {
+  color: var(--text-dim);
+  font-size: 13px;
+}
+.help-list {
+  margin: 0;
+  padding-left: 22px;
+  line-height: 1.7;
+}
+.help-list li {
+  margin-bottom: 8px;
+}
+.help-list li:last-child {
+  margin-bottom: 0;
+}
+.help-sublist {
+  margin-top: 8px;
+}
+/* 定義リスト形式(見出し=dt / 説明=dd)で各画面・項目を読みやすく並べる。 */
+.help-dl {
+  margin: 0;
+}
+.help-dl dt {
+  font-weight: 600;
+  margin: 18px 0 6px;
+}
+.help-dl dt:first-child {
+  margin-top: 0;
+}
+.help-dl dd {
+  margin: 0;
+  padding-left: 14px;
+  border-left: 2px solid var(--border);
+  line-height: 1.7;
+}
+.help-inline-note {
+  display: block;
+  margin-top: 6px;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+/* ヘルプ本文中のパス/ファイル名などのインラインコード。 */
+.view code {
+  background: var(--bg-elev2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-size: 12.5px;
+  word-break: break-all;
+}

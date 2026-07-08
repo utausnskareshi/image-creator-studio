@@ -1,0 +1,65 @@
+# ===== Image Creator Studio .gitignore =====
+# 巨大なモデル・成果物・依存物はコミットしない（アプリは軽量配布が前提）
+
+# --- Node / フロントエンド ---
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# --- Rust / Tauri ---
+target/
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+
+# --- Python / backend ---
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- アプリ実行時データ（ユーザー環境で生成・DLされるもの）---
+# ComfyUI本体はインストーラに含めず、初回に取得する
+backend/runtime/
+backend/comfyui/
+# 量子化モデル・チェックポイント等（数GB〜数十GB。実体は data_dir 配下=リポジトリ外）
+models/
+checkpoints/
+loras/
+controlnet/
+# 上記 models/ は任意階層にマッチするため、backend のソースパッケージ models は除外から戻す
+# （__pycache__/ や *.pyc はディレクトリ復活後も個別パターンで除外されたまま）
+!backend/src/ics_backend/models/
+# 生成結果・キャッシュ・ログ
+outputs/
+cache/
+logs/
+*.log
+
+# --- リリース同梱物（ビルド時に scripts/prepare-backend-bundle.ps1 が生成。巨大/派生物のため非コミット） ---
+# uv 本体(~30MB)と ics_backend wheel。ディレクトリ自体は .gitkeep で追跡する。
+apps/desktop/src-tauri/resources/backend-bootstrap/uv.exe
+apps/desktop/src-tauri/resources/backend-bootstrap/*.whl
+# backend wheel のビルド出力
+backend/dist/
+
+# --- 環境変数・秘匿情報 ---
+.env
+.env.*
+!.env.example
+
+# --- OS ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# --- エディタ ---
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.shared.json

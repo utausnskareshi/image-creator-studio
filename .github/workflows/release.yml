@@ -1,0 +1,60 @@
+name: Release
+
+# `v1.0.0` のようなタグを push すると、Windows ランナーでインストーラをビルドし
+# GitHub Release に自動添付する(= インストーラの公開)。
+#   例) git tag v1.0.0 && git push origin v1.0.0
+on:
+  push:
+    tags:
+      - "v*"
+
+# Release の作成・アセット添付に必要(GITHUB_TOKEN への書き込み権限)。
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: リポジトリを取得
+        uses: actions/checkout@v4
+
+      - name: pnpm を用意
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Node.js を用意
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Rust ツールチェーンを用意
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Rust ビルドキャッシュ
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: apps/desktop/src-tauri
+
+      - name: 依存関係をインストール
+        run: pnpm install --frozen-lockfile
+
+      # tauri-action が `tauri build` を実行する。tauri.conf.json の beforeBuildCommand
+      # 経由で、フロントのビルドと scripts/prepare-backend-bundle.ps1(uv 取得 + backend
+      # wheel ビルド)も自動的に走る。生成された NSIS インストーラを、push された
+      # タグ名の GitHub Release へ添付する。
+      - name: ビルドして Release へ添付
+        uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          projectPath: apps/desktop
+          tagName: ${{ github.ref_name }}
+          releaseName: "Image Creator Studio ${{ github.ref_name }}"
+          releaseBody: |
+            Windows 向けインストーラです。下記アセットの
+            `Image Creator Studio_*_x64-setup.exe` をダウンロードしてください。
+          releaseDraft: false
+          prerelease: false

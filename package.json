@@ -1,0 +1,19 @@
+{
+  "name": "image-creator-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VRAM 8GB向けにローカルでオフライン動作する画像/動画生成デスクトップアプリ。内蔵ComfyUIを推論エンジンとして利用する。",
+  "license": "MIT",
+  "packageManager": "pnpm@10.33.2",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @ics/desktop dev",
+    "build": "pnpm --filter @ics/desktop build",
+    "tauri": "pnpm --filter @ics/desktop tauri"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}

@@ -1,0 +1,4 @@
+# このディレクトリには、クリーンWindowsでの初回起動時に backend-venv を自動構築するための
+# 同梱物（uv.exe と ics_backend wheel）が配置される。
+# 実体はビルド時に scripts/prepare-backend-bundle.ps1 が生成し、巨大/派生物のため Git 追跡しない
+# （.gitignore 参照）。このディレクトリ自体を残すため .gitkeep を追跡する。
